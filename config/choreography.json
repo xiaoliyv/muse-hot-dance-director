@@ -1,5 +1,5 @@
 {
-  "version": "2.4.0",
+  "version": "2.7.1",
   "rule": "骨架不变(0-2钩子/约5秒回眸/9.2定格),钩子与中段线与定格按台账轮换,相邻两条不得同钩子同定格",
   "hooks": [
     {
@@ -133,5 +133,17 @@
     "mid_line_id",
     "ending",
     "tricks_used"
-  ]
+  ],
+  "tempo": {
+    "hook_structure": "3击+1定格,每击间约0.15秒定格感",
+    "jump_max": 1,
+    "bpm_match": "快歌减小幅度增加定格,慢歌放大动作",
+    "blur_limit": "只许手部动态模糊,脸躯干糊报TEMPO_RUSH",
+    "ending": {
+      "decelerate_after_s": 8.6,
+      "freeze_hold_s": 0.8,
+      "freeze_face_check": true,
+      "avoid": "双手比心(手指易变形),改单手比心/手指触唇"
+    }
+  }
 }
