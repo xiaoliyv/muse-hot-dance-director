@@ -1,5 +1,5 @@
 {
-  "version": "2.6.1",
+  "version": "2.6.2",
   "target": {
     "duration_s": 10,
     "fps": 24,
@@ -76,7 +76,7 @@
     {
       "start": 9.2,
       "end": 10.0,
-      "cue": "锁定收尾姿势，检查封面可用性"
+      "cue": "锁定收尾姿势，检查定格完整性"
     }
   ],
   "extra_checks": [
@@ -148,10 +148,7 @@
       "cinematic"
     ],
     "delivery": [
-      "video",
-      "cover",
-      "caption",
-      "douyin_hashtags"
+      "video"
     ],
     "hook": {
       "start_s": 0.0,

@@ -21,7 +21,7 @@ const Beat = (() => {
                   at(Math.round((n+last)/2)),at(last),10];
     const moves = [...dance.moves, loop
       ? "放松收势，沿最短路径回到参考图的手位、脚位与视线，让下一轮第一拍能自然接上。"
-      : "保持刚才的姿势和视线至末帧，留出一张清晰的封面。"];
+      : "保持刚才的姿势和视线至末帧，定格收尾。"];
     const beats = [];
     for (let i=-30;i<=30;i++) if (at(i)>=0 && at(i)<10) beats.push(at(i));
     const accents=(dance.counts||[]).map((cue,j)=>({at:at(j/2),cue}));

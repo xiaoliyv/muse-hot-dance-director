@@ -104,7 +104,7 @@ def schedule(times, duration, config, boundaries=None):
                 selected[i].append(check)
 
     add(0, "首帧 · 核对参考图", 0)
-    add(times[-1], "末帧 · 检查头脚和封面", len(times) - 1)
+    add(times[-1], "末帧 · 检查头脚和定格", len(times) - 1)
     add(0.5, "开场动作")
     add(duration - 0.5, "收尾动作")
     if boundaries:

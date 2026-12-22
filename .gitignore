@@ -1,4 +1,9 @@
-assets/bgm/*.mp3
-*.zip
 .DS_Store
+*.mov
 __pycache__/
+*.py[cod]
+.env
+/check_frames/
+/review/
+/review-*/
+.pytest_cache/
