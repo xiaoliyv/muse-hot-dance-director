@@ -1,5 +1,8 @@
 # Changelog
 
+## v2.6.1 · 交付只给视频（2026-12-22）
+- 交付只给视频,不需要封面、文案和抖音话题标签,用户另行要求时才给。
+
 ## v2.6.0 · BGM等待上传+提示词模板库+去封面（2026-12-22）
 - BGM 音频与目录移除,config/bgm-library.json 标记 awaiting_upload,等待用户上传 BGM 合集后去重分类编号入库。
 - 新增提示词模板库 config/prompt-templates.json 与 references/prompt-templates.md:四套钩子×中段线模板+锚点块/场景块/负向词。
