@@ -1,5 +1,5 @@
 {
-  "version": "2.5.0",
+  "version": "2.6.0",
   "target": {
     "duration_s": 10,
     "fps": 24,
@@ -200,11 +200,8 @@
       "pair_bgm_per_outfit": true
     },
     "bgm": {
-      "library": "assets/bgm/",
-      "catalog": "config/bgm-library.json",
-      "count": 232,
-      "priority": "library_first_pair_with_wardrobe_category",
-      "bpm": "auto_estimated_verify_by_listening"
+      "status": "awaiting_upload",
+      "count": 0
     }
   },
   "acceptance": {

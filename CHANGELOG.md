@@ -1,5 +1,10 @@
 # Changelog
 
+## v2.6.0 · BGM等待上传+提示词模板库+去封面（2026-12-22）
+- BGM 音频与目录移除,config/bgm-library.json 标记 awaiting_upload,等待用户上传 BGM 合集后去重分类编号入库。
+- 新增提示词模板库 config/prompt-templates.json 与 references/prompt-templates.md:四套钩子×中段线模板+锚点块/场景块/负向词。
+- 交付改为三件套:视频+文案+抖音话题标签,不再需要封面。
+
 ## v2.5.0 · 运镜分级（2026-12-22）
 - 运镜四级:CAM-A固定机位(默认)/CAM-B微推近约10%/CAM-C跟随微摇≤画宽5%/CAM-D高潮仰拍(仅回眸段),按服装匹配,台账轮换相邻不同级。
 - 验收新增偏差代码 CAM_OVER/CAM_DRIFT;新增 config/camera.json 与 references/camera-grading.md。

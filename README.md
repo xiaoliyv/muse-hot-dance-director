@@ -1,6 +1,8 @@
-# Muse 热舞短片导演 · v2.5.0 人物锁死 + 服装库/BGM库优先搭配 + 水泥墙大尺度冲击版
+# Muse 热舞短片导演 · v2.6.0 人物锁死 + 服装库/BGM库优先搭配 + 水泥墙大尺度冲击版
 
-> **开源版说明**：本仓库含全部规则、配置、服装库图（109 套）、人物参考图与 BGM 目录索引；不附带 BGM 音频（版权），自备方法见 `assets/bgm/README.md`。
+> **开源版说明**：本仓库含全部规则、配置、服装库图（109 套）与人物参考图；BGM 等待自备合集上传，见 `assets/bgm/README.md`。
+
+> **v2.6.0 更新（2026-12-22）**：BGM 已移除，等待用户上传 BGM 合集后重新入库；新增提示词模板库（`config/prompt-templates.json`）；交付改为视频+文案+抖音话题标签，不再需要封面。
 
 > **v2.5.0 更新（2026-12-22）**：新增运镜分级——CAM-A固定/CAM-B微推近/CAM-C跟随微摇/CAM-D高潮仰拍，台账轮换，验收新增 CAM_OVER/CAM_DRIFT；配置 `config/camera.json`，说明 `references/camera-grading.md`。
 
