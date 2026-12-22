@@ -1,5 +1,9 @@
 # Changelog
 
+## v2.5.0 · 运镜分级（2026-12-22）
+- 运镜四级:CAM-A固定机位(默认)/CAM-B微推近约10%/CAM-C跟随微摇≤画宽5%/CAM-D高潮仰拍(仅回眸段),按服装匹配,台账轮换相邻不同级。
+- 验收新增偏差代码 CAM_OVER/CAM_DRIFT;新增 config/camera.json 与 references/camera-grading.md。
+
 ## v2.4.0 · 动作轮换系统（2026-12-22）
 - 前2秒钩子四种轮换:HOOK-A顶胯四连击/HOOK-B发丝甩头/HOOK-C手势卡点/HOOK-D转身入画,按服装类别匹配。
 - 中段三线:MID-BODY包臀线/MID-SKIRT蓬裙线/MID-QIPAO旗袍线。
