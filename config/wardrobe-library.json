@@ -1,8 +1,8 @@
 {
-  "version": "2.8.0",
+  "version": "2.8.1",
   "rule": "优先从本服装库选择衣服并搭配BGM;用户指定优先,其次库内未用且匹配BGM/季节,库内轮换用完或用户要求新款才自创",
   "character": "assets/character-reference.png 人物锁死,只取服装不取模特脸发型背景",
-  "count": 159,
+  "count": 179,
   "items": [
     {
       "id": "WARD-001",
@@ -2708,6 +2708,386 @@
       "notes": [
         "正面人物服装图,指定人物一致性",
         "擦边款,服装完整不走光"
+      ]
+    },
+    {
+      "id": "WARD-160",
+      "name": "红金绣短旗袍",
+      "file": "assets/wardrobe/WARD-160-红金绣短旗袍.jpg",
+      "original_file": "旗袍20套编号1",
+      "category": "国风旗袍",
+      "bgm": {
+        "genre": "古典国风",
+        "bpm": 118,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W01 浅灰横缝",
+      "dance_focus": "旗袍线扭身回眸",
+      "notes": [
+        "正面人物服装图,指定人物一致性",
+        "擦边款,服装完整不走光",
+        "长款注意鞋尖入画"
+      ]
+    },
+    {
+      "id": "WARD-161",
+      "name": "黑金纹短旗袍",
+      "file": "assets/wardrobe/WARD-161-黑金纹短旗袍.jpg",
+      "original_file": "旗袍20套编号2",
+      "category": "国风旗袍",
+      "bgm": {
+        "genre": "古典国风",
+        "bpm": 118,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W05 浅灰斑驳",
+      "dance_focus": "旗袍线扭身回眸",
+      "notes": [
+        "正面人物服装图,指定人物一致性",
+        "擦边款,服装完整不走光",
+        "长款注意鞋尖入画"
+      ]
+    },
+    {
+      "id": "WARD-162",
+      "name": "白蕾丝短旗袍",
+      "file": "assets/wardrobe/WARD-162-白蕾丝短旗袍.jpg",
+      "original_file": "旗袍20套编号3",
+      "category": "国风旗袍",
+      "bgm": {
+        "genre": "古典国风",
+        "bpm": 118,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W02 深灰竖缝",
+      "dance_focus": "旗袍线扭身回眸",
+      "notes": [
+        "正面人物服装图,指定人物一致性",
+        "擦边款,服装完整不走光",
+        "长款注意鞋尖入画"
+      ]
+    },
+    {
+      "id": "WARD-163",
+      "name": "翡翠绿缎面短旗袍",
+      "file": "assets/wardrobe/WARD-163-翡翠绿缎面短旗袍.jpg",
+      "original_file": "旗袍20套编号4",
+      "category": "国风旗袍",
+      "bgm": {
+        "genre": "古典国风",
+        "bpm": 118,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W04 暖浅灰斜阳",
+      "dance_focus": "旗袍线扭身回眸",
+      "notes": [
+        "正面人物服装图,指定人物一致性",
+        "擦边款,服装完整不走光",
+        "长款注意鞋尖入画"
+      ]
+    },
+    {
+      "id": "WARD-164",
+      "name": "酒红丝绒长旗袍",
+      "file": "assets/wardrobe/WARD-164-酒红丝绒长旗袍.jpg",
+      "original_file": "旗袍20套编号5",
+      "category": "国风旗袍",
+      "bgm": {
+        "genre": "古典国风",
+        "bpm": 118,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W01 浅灰横缝",
+      "dance_focus": "旗袍线扭身回眸",
+      "notes": [
+        "正面人物服装图,指定人物一致性",
+        "擦边款,服装完整不走光",
+        "长款注意鞋尖入画"
+      ]
+    },
+    {
+      "id": "WARD-165",
+      "name": "粉刺绣短旗袍",
+      "file": "assets/wardrobe/WARD-165-粉刺绣短旗袍.jpg",
+      "original_file": "旗袍20套编号6",
+      "category": "国风旗袍",
+      "bgm": {
+        "genre": "古典国风",
+        "bpm": 118,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W05 浅灰斑驳",
+      "dance_focus": "旗袍线扭身回眸",
+      "notes": [
+        "正面人物服装图,指定人物一致性",
+        "擦边款,服装完整不走光",
+        "长款注意鞋尖入画"
+      ]
+    },
+    {
+      "id": "WARD-166",
+      "name": "浅蓝缎面短旗袍",
+      "file": "assets/wardrobe/WARD-166-浅蓝缎面短旗袍.jpg",
+      "original_file": "旗袍20套编号7",
+      "category": "国风旗袍",
+      "bgm": {
+        "genre": "古典国风",
+        "bpm": 118,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W02 深灰竖缝",
+      "dance_focus": "旗袍线扭身回眸",
+      "notes": [
+        "正面人物服装图,指定人物一致性",
+        "擦边款,服装完整不走光",
+        "长款注意鞋尖入画"
+      ]
+    },
+    {
+      "id": "WARD-167",
+      "name": "紫蕾丝短旗袍",
+      "file": "assets/wardrobe/WARD-167-紫蕾丝短旗袍.jpg",
+      "original_file": "旗袍20套编号8",
+      "category": "国风旗袍",
+      "bgm": {
+        "genre": "古典国风",
+        "bpm": 118,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W04 暖浅灰斜阳",
+      "dance_focus": "旗袍线扭身回眸",
+      "notes": [
+        "正面人物服装图,指定人物一致性",
+        "擦边款,服装完整不走光",
+        "长款注意鞋尖入画"
+      ]
+    },
+    {
+      "id": "WARD-168",
+      "name": "香槟金亮片旗袍裙",
+      "file": "assets/wardrobe/WARD-168-香槟金亮片旗袍裙.jpg",
+      "original_file": "旗袍20套编号9",
+      "category": "国风旗袍",
+      "bgm": {
+        "genre": "古典国风",
+        "bpm": 118,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W01 浅灰横缝",
+      "dance_focus": "旗袍线扭身回眸",
+      "notes": [
+        "正面人物服装图,指定人物一致性",
+        "擦边款,服装完整不走光",
+        "长款注意鞋尖入画"
+      ]
+    },
+    {
+      "id": "WARD-169",
+      "name": "墨绿单肩旗袍裙",
+      "file": "assets/wardrobe/WARD-169-墨绿单肩旗袍裙.jpg",
+      "original_file": "旗袍20套编号10",
+      "category": "国风旗袍",
+      "bgm": {
+        "genre": "古典国风",
+        "bpm": 118,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W05 浅灰斑驳",
+      "dance_focus": "旗袍线扭身回眸",
+      "notes": [
+        "正面人物服装图,指定人物一致性",
+        "擦边款,服装完整不走光",
+        "长款注意鞋尖入画"
+      ]
+    },
+    {
+      "id": "WARD-170",
+      "name": "奶白针织旗袍裙",
+      "file": "assets/wardrobe/WARD-170-奶白针织旗袍裙.jpg",
+      "original_file": "旗袍20套编号11",
+      "category": "国风旗袍",
+      "bgm": {
+        "genre": "古典国风",
+        "bpm": 118,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W02 深灰竖缝",
+      "dance_focus": "旗袍线扭身回眸",
+      "notes": [
+        "正面人物服装图,指定人物一致性",
+        "擦边款,服装完整不走光",
+        "长款注意鞋尖入画"
+      ]
+    },
+    {
+      "id": "WARD-171",
+      "name": "藏青刺绣短旗袍",
+      "file": "assets/wardrobe/WARD-171-藏青刺绣短旗袍.jpg",
+      "original_file": "旗袍20套编号12",
+      "category": "国风旗袍",
+      "bgm": {
+        "genre": "古典国风",
+        "bpm": 118,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W04 暖浅灰斜阳",
+      "dance_focus": "旗袍线扭身回眸",
+      "notes": [
+        "正面人物服装图,指定人物一致性",
+        "擦边款,服装完整不走光",
+        "长款注意鞋尖入画"
+      ]
+    },
+    {
+      "id": "WARD-172",
+      "name": "玫红缎面短旗袍",
+      "file": "assets/wardrobe/WARD-172-玫红缎面短旗袍.jpg",
+      "original_file": "旗袍20套编号13",
+      "category": "国风旗袍",
+      "bgm": {
+        "genre": "古典国风",
+        "bpm": 118,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W01 浅灰横缝",
+      "dance_focus": "旗袍线扭身回眸",
+      "notes": [
+        "正面人物服装图,指定人物一致性",
+        "擦边款,服装完整不走光",
+        "长款注意鞋尖入画"
+      ]
+    },
+    {
+      "id": "WARD-173",
+      "name": "黑蕾丝长旗袍",
+      "file": "assets/wardrobe/WARD-173-黑蕾丝长旗袍.jpg",
+      "original_file": "旗袍20套编号14",
+      "category": "国风旗袍",
+      "bgm": {
+        "genre": "古典国风",
+        "bpm": 118,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W05 浅灰斑驳",
+      "dance_focus": "旗袍线扭身回眸",
+      "notes": [
+        "正面人物服装图,指定人物一致性",
+        "擦边款,服装完整不走光",
+        "长款注意鞋尖入画"
+      ]
+    },
+    {
+      "id": "WARD-174",
+      "name": "金刺绣短旗袍",
+      "file": "assets/wardrobe/WARD-174-金刺绣短旗袍.jpg",
+      "original_file": "旗袍20套编号15",
+      "category": "国风旗袍",
+      "bgm": {
+        "genre": "古典国风",
+        "bpm": 118,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W02 深灰竖缝",
+      "dance_focus": "旗袍线扭身回眸",
+      "notes": [
+        "正面人物服装图,指定人物一致性",
+        "擦边款,服装完整不走光",
+        "长款注意鞋尖入画"
+      ]
+    },
+    {
+      "id": "WARD-175",
+      "name": "浅绿碎花短旗袍",
+      "file": "assets/wardrobe/WARD-175-浅绿碎花短旗袍.jpg",
+      "original_file": "旗袍20套编号16",
+      "category": "国风旗袍",
+      "bgm": {
+        "genre": "古典国风",
+        "bpm": 118,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W04 暖浅灰斜阳",
+      "dance_focus": "旗袍线扭身回眸",
+      "notes": [
+        "正面人物服装图,指定人物一致性",
+        "擦边款,服装完整不走光",
+        "长款注意鞋尖入画"
+      ]
+    },
+    {
+      "id": "WARD-176",
+      "name": "白金绣短旗袍",
+      "file": "assets/wardrobe/WARD-176-白金绣短旗袍.jpg",
+      "original_file": "旗袍20套编号17",
+      "category": "国风旗袍",
+      "bgm": {
+        "genre": "古典国风",
+        "bpm": 118,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W01 浅灰横缝",
+      "dance_focus": "旗袍线扭身回眸",
+      "notes": [
+        "正面人物服装图,指定人物一致性",
+        "擦边款,服装完整不走光",
+        "长款注意鞋尖入画"
+      ]
+    },
+    {
+      "id": "WARD-177",
+      "name": "深蓝丝绒短旗袍",
+      "file": "assets/wardrobe/WARD-177-深蓝丝绒短旗袍.jpg",
+      "original_file": "旗袍20套编号18",
+      "category": "国风旗袍",
+      "bgm": {
+        "genre": "古典国风",
+        "bpm": 118,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W05 浅灰斑驳",
+      "dance_focus": "旗袍线扭身回眸",
+      "notes": [
+        "正面人物服装图,指定人物一致性",
+        "擦边款,服装完整不走光",
+        "长款注意鞋尖入画"
+      ]
+    },
+    {
+      "id": "WARD-178",
+      "name": "粉白国风旗袍短裙",
+      "file": "assets/wardrobe/WARD-178-粉白国风旗袍短裙.jpg",
+      "original_file": "旗袍20套编号19",
+      "category": "国风旗袍",
+      "bgm": {
+        "genre": "古典国风",
+        "bpm": 118,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W02 深灰竖缝",
+      "dance_focus": "旗袍线扭身回眸",
+      "notes": [
+        "正面人物服装图,指定人物一致性",
+        "擦边款,服装完整不走光",
+        "长款注意鞋尖入画"
+      ]
+    },
+    {
+      "id": "WARD-179",
+      "name": "黑红绣短旗袍",
+      "file": "assets/wardrobe/WARD-179-黑红绣短旗袍.jpg",
+      "original_file": "旗袍20套编号20",
+      "category": "国风旗袍",
+      "bgm": {
+        "genre": "古典国风",
+        "bpm": 118,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W04 暖浅灰斜阳",
+      "dance_focus": "旗袍线扭身回眸",
+      "notes": [
+        "正面人物服装图,指定人物一致性",
+        "擦边款,服装完整不走光",
+        "长款注意鞋尖入画"
       ]
     }
   ]
