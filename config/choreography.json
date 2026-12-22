@@ -146,5 +146,26 @@
       "avoid": "双手比心(手指易变形),改单手比心/手指触唇"
     },
     "intensity": "节奏只管快慢,每击幅度放大一档;中段无>1秒闲置,3-4秒body wave/顶胯画圈填空"
+  },
+  "opening_gestures": {
+    "rule": "不固定指镜头,按BGM+服装+编舞选",
+    "options": [
+      "点镜头",
+      "比枪手势",
+      "兰花指",
+      "托腮",
+      "猫爪",
+      "比心",
+      "叉腰顶胯",
+      "手扶腰扭胯",
+      "甩发定格"
+    ],
+    "rotation": "相邻两条不同,台账记opening_gesture"
+  },
+  "action_density": {
+    "max_main_actions_10s": 8,
+    "gesture_ratio_max": 0.4,
+    "one_main_per_beat": true,
+    "fast_bpm_over_128": "减一个主动作加大定格"
   }
 }
