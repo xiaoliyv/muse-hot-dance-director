@@ -1,8 +1,8 @@
 {
-  "version": "2.8.1",
+  "version": "2.8.2",
   "rule": "优先从本服装库选择衣服并搭配BGM;用户指定优先,其次库内未用且匹配BGM/季节,库内轮换用完或用户要求新款才自创",
   "character": "assets/character-reference.png 人物锁死,只取服装不取模特脸发型背景",
-  "count": 179,
+  "count": 199,
   "items": [
     {
       "id": "WARD-001",
@@ -3088,6 +3088,386 @@
         "正面人物服装图,指定人物一致性",
         "擦边款,服装完整不走光",
         "长款注意鞋尖入画"
+      ]
+    },
+    {
+      "id": "WARD-180",
+      "name": "黑白女仆装",
+      "file": "assets/wardrobe/WARD-180-黑白女仆装.jpg",
+      "original_file": "cosplay20套编号1",
+      "category": "女仆甜酷",
+      "bgm": {
+        "genre": "宅舞甜萌",
+        "bpm": 126,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W01 浅灰横缝明亮光",
+      "dance_focus": "宅舞手势卡点",
+      "notes": [
+        "正面人物服装图,指定人物一致性",
+        "可爱cosplay,服装完整",
+        "头饰翅膀道具可带,注意不遮脸"
+      ]
+    },
+    {
+      "id": "WARD-181",
+      "name": "粉猫耳女仆装",
+      "file": "assets/wardrobe/WARD-181-粉猫耳女仆装.jpg",
+      "original_file": "cosplay20套编号2",
+      "category": "女仆甜酷",
+      "bgm": {
+        "genre": "宅舞甜萌",
+        "bpm": 126,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W01 浅灰横缝明亮光",
+      "dance_focus": "宅舞手势卡点",
+      "notes": [
+        "正面人物服装图,指定人物一致性",
+        "可爱cosplay,服装完整",
+        "头饰翅膀道具可带,注意不遮脸"
+      ]
+    },
+    {
+      "id": "WARD-182",
+      "name": "水手服百褶裙",
+      "file": "assets/wardrobe/WARD-182-水手服百褶裙.jpg",
+      "original_file": "cosplay20套编号3",
+      "category": "女仆甜酷",
+      "bgm": {
+        "genre": "宅舞甜萌",
+        "bpm": 126,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W01 浅灰横缝明亮光",
+      "dance_focus": "宅舞手势卡点",
+      "notes": [
+        "正面人物服装图,指定人物一致性",
+        "可爱cosplay,服装完整",
+        "头饰翅膀道具可带,注意不遮脸"
+      ]
+    },
+    {
+      "id": "WARD-183",
+      "name": "粉洛丽塔蓬蓬裙",
+      "file": "assets/wardrobe/WARD-183-粉洛丽塔蓬蓬裙.jpg",
+      "original_file": "cosplay20套编号4",
+      "category": "女仆甜酷",
+      "bgm": {
+        "genre": "宅舞甜萌",
+        "bpm": 126,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W01 浅灰横缝明亮光",
+      "dance_focus": "宅舞手势卡点",
+      "notes": [
+        "正面人物服装图,指定人物一致性",
+        "可爱cosplay,服装完整",
+        "头饰翅膀道具可带,注意不遮脸"
+      ]
+    },
+    {
+      "id": "WARD-184",
+      "name": "白天使翅膀裙",
+      "file": "assets/wardrobe/WARD-184-白天使翅膀裙.jpg",
+      "original_file": "cosplay20套编号5",
+      "category": "女仆甜酷",
+      "bgm": {
+        "genre": "宅舞甜萌",
+        "bpm": 126,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W01 浅灰横缝明亮光",
+      "dance_focus": "宅舞手势卡点",
+      "notes": [
+        "正面人物服装图,指定人物一致性",
+        "可爱cosplay,服装完整",
+        "头饰翅膀道具可带,注意不遮脸"
+      ]
+    },
+    {
+      "id": "WARD-185",
+      "name": "黑小恶魔翅膀裙",
+      "file": "assets/wardrobe/WARD-185-黑小恶魔翅膀裙.jpg",
+      "original_file": "cosplay20套编号6",
+      "category": "女仆甜酷",
+      "bgm": {
+        "genre": "宅舞甜萌",
+        "bpm": 126,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W01 浅灰横缝明亮光",
+      "dance_focus": "宅舞手势卡点",
+      "notes": [
+        "正面人物服装图,指定人物一致性",
+        "可爱cosplay,服装完整",
+        "头饰翅膀道具可带,注意不遮脸"
+      ]
+    },
+    {
+      "id": "WARD-186",
+      "name": "粉公主蓬蓬裙",
+      "file": "assets/wardrobe/WARD-186-粉公主蓬蓬裙.jpg",
+      "original_file": "cosplay20套编号7",
+      "category": "女仆甜酷",
+      "bgm": {
+        "genre": "宅舞甜萌",
+        "bpm": 126,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W01 浅灰横缝明亮光",
+      "dance_focus": "宅舞手势卡点",
+      "notes": [
+        "正面人物服装图,指定人物一致性",
+        "可爱cosplay,服装完整",
+        "头饰翅膀道具可带,注意不遮脸"
+      ]
+    },
+    {
+      "id": "WARD-187",
+      "name": "蓝美人鱼亮片裙",
+      "file": "assets/wardrobe/WARD-187-蓝美人鱼亮片裙.jpg",
+      "original_file": "cosplay20套编号8",
+      "category": "女仆甜酷",
+      "bgm": {
+        "genre": "宅舞甜萌",
+        "bpm": 126,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W01 浅灰横缝明亮光",
+      "dance_focus": "宅舞手势卡点",
+      "notes": [
+        "正面人物服装图,指定人物一致性",
+        "可爱cosplay,服装完整",
+        "头饰翅膀道具可带,注意不遮脸"
+      ]
+    },
+    {
+      "id": "WARD-188",
+      "name": "绿小仙子裙",
+      "file": "assets/wardrobe/WARD-188-绿小仙子裙.jpg",
+      "original_file": "cosplay20套编号9",
+      "category": "女仆甜酷",
+      "bgm": {
+        "genre": "宅舞甜萌",
+        "bpm": 126,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W01 浅灰横缝明亮光",
+      "dance_focus": "宅舞手势卡点",
+      "notes": [
+        "正面人物服装图,指定人物一致性",
+        "可爱cosplay,服装完整",
+        "头饰翅膀道具可带,注意不遮脸"
+      ]
+    },
+    {
+      "id": "WARD-189",
+      "name": "熊猫连帽短裙",
+      "file": "assets/wardrobe/WARD-189-熊猫连帽短裙.jpg",
+      "original_file": "cosplay20套编号10",
+      "category": "女仆甜酷",
+      "bgm": {
+        "genre": "宅舞甜萌",
+        "bpm": 126,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W01 浅灰横缝明亮光",
+      "dance_focus": "宅舞手势卡点",
+      "notes": [
+        "正面人物服装图,指定人物一致性",
+        "可爱cosplay,服装完整",
+        "头饰翅膀道具可带,注意不遮脸"
+      ]
+    },
+    {
+      "id": "WARD-190",
+      "name": "草莓蛋糕蓬蓬裙",
+      "file": "assets/wardrobe/WARD-190-草莓蛋糕蓬蓬裙.jpg",
+      "original_file": "cosplay20套编号11",
+      "category": "女仆甜酷",
+      "bgm": {
+        "genre": "宅舞甜萌",
+        "bpm": 126,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W01 浅灰横缝明亮光",
+      "dance_focus": "宅舞手势卡点",
+      "notes": [
+        "正面人物服装图,指定人物一致性",
+        "可爱cosplay,服装完整",
+        "头饰翅膀道具可带,注意不遮脸"
+      ]
+    },
+    {
+      "id": "WARD-191",
+      "name": "圣诞红白短裙",
+      "file": "assets/wardrobe/WARD-191-圣诞红白短裙.jpg",
+      "original_file": "cosplay20套编号12",
+      "category": "女仆甜酷",
+      "bgm": {
+        "genre": "宅舞甜萌",
+        "bpm": 126,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W01 浅灰横缝明亮光",
+      "dance_focus": "宅舞手势卡点",
+      "notes": [
+        "正面人物服装图,指定人物一致性",
+        "可爱cosplay,服装完整",
+        "头饰翅膀道具可带,注意不遮脸"
+      ]
+    },
+    {
+      "id": "WARD-192",
+      "name": "万圣节南瓜裙",
+      "file": "assets/wardrobe/WARD-192-万圣节南瓜裙.jpg",
+      "original_file": "cosplay20套编号13",
+      "category": "女仆甜酷",
+      "bgm": {
+        "genre": "宅舞甜萌",
+        "bpm": 126,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W01 浅灰横缝明亮光",
+      "dance_focus": "宅舞手势卡点",
+      "notes": [
+        "正面人物服装图,指定人物一致性",
+        "可爱cosplay,服装完整",
+        "头饰翅膀道具可带,注意不遮脸"
+      ]
+    },
+    {
+      "id": "WARD-193",
+      "name": "JK学院制服",
+      "file": "assets/wardrobe/WARD-193-JK学院制服.jpg",
+      "original_file": "cosplay20套编号14",
+      "category": "女仆甜酷",
+      "bgm": {
+        "genre": "宅舞甜萌",
+        "bpm": 126,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W01 浅灰横缝明亮光",
+      "dance_focus": "宅舞手势卡点",
+      "notes": [
+        "正面人物服装图,指定人物一致性",
+        "可爱cosplay,服装完整",
+        "头饰翅膀道具可带,注意不遮脸"
+      ]
+    },
+    {
+      "id": "WARD-194",
+      "name": "粉护士风连衣裙",
+      "file": "assets/wardrobe/WARD-194-粉护士风连衣裙.jpg",
+      "original_file": "cosplay20套编号15",
+      "category": "女仆甜酷",
+      "bgm": {
+        "genre": "宅舞甜萌",
+        "bpm": 126,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W01 浅灰横缝明亮光",
+      "dance_focus": "宅舞手势卡点",
+      "notes": [
+        "正面人物服装图,指定人物一致性",
+        "可爱cosplay,服装完整",
+        "头饰翅膀道具可带,注意不遮脸"
+      ]
+    },
+    {
+      "id": "WARD-195",
+      "name": "紫小魔女裙",
+      "file": "assets/wardrobe/WARD-195-紫小魔女裙.jpg",
+      "original_file": "cosplay20套编号16",
+      "category": "女仆甜酷",
+      "bgm": {
+        "genre": "宅舞甜萌",
+        "bpm": 126,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W01 浅灰横缝明亮光",
+      "dance_focus": "宅舞手势卡点",
+      "notes": [
+        "正面人物服装图,指定人物一致性",
+        "可爱cosplay,服装完整",
+        "头饰翅膀道具可带,注意不遮脸"
+      ]
+    },
+    {
+      "id": "WARD-196",
+      "name": "粉白偶像打歌服",
+      "file": "assets/wardrobe/WARD-196-粉白偶像打歌服.jpg",
+      "original_file": "cosplay20套编号17",
+      "category": "女仆甜酷",
+      "bgm": {
+        "genre": "宅舞甜萌",
+        "bpm": 126,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W01 浅灰横缝明亮光",
+      "dance_focus": "宅舞手势卡点",
+      "notes": [
+        "正面人物服装图,指定人物一致性",
+        "可爱cosplay,服装完整",
+        "头饰翅膀道具可带,注意不遮脸"
+      ]
+    },
+    {
+      "id": "WARD-197",
+      "name": "蓝啦啦队套装",
+      "file": "assets/wardrobe/WARD-197-蓝啦啦队套装.jpg",
+      "original_file": "cosplay20套编号18",
+      "category": "女仆甜酷",
+      "bgm": {
+        "genre": "宅舞甜萌",
+        "bpm": 126,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W01 浅灰横缝明亮光",
+      "dance_focus": "宅舞手势卡点",
+      "notes": [
+        "正面人物服装图,指定人物一致性",
+        "可爱cosplay,服装完整",
+        "头饰翅膀道具可带,注意不遮脸"
+      ]
+    },
+    {
+      "id": "WARD-198",
+      "name": "白兔耳连衣裙",
+      "file": "assets/wardrobe/WARD-198-白兔耳连衣裙.jpg",
+      "original_file": "cosplay20套编号19",
+      "category": "女仆甜酷",
+      "bgm": {
+        "genre": "宅舞甜萌",
+        "bpm": 126,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W01 浅灰横缝明亮光",
+      "dance_focus": "宅舞手势卡点",
+      "notes": [
+        "正面人物服装图,指定人物一致性",
+        "可爱cosplay,服装完整",
+        "头饰翅膀道具可带,注意不遮脸"
+      ]
+    },
+    {
+      "id": "WARD-199",
+      "name": "小红帽斗篷裙",
+      "file": "assets/wardrobe/WARD-199-小红帽斗篷裙.jpg",
+      "original_file": "cosplay20套编号20",
+      "category": "女仆甜酷",
+      "bgm": {
+        "genre": "宅舞甜萌",
+        "bpm": 126,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W01 浅灰横缝明亮光",
+      "dance_focus": "宅舞手势卡点",
+      "notes": [
+        "正面人物服装图,指定人物一致性",
+        "可爱cosplay,服装完整",
+        "头饰翅膀道具可带,注意不遮脸"
       ]
     }
   ]
