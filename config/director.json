@@ -1,5 +1,5 @@
 {
-  "version": "2.7.4",
+  "version": "2.8.0",
   "target": {
     "duration_s": 10,
     "fps": 24,
@@ -70,13 +70,18 @@
     },
     {
       "start": 7.6,
+      "end": 8.6,
+      "cue": "恢复律动并按预检方案踩拍走近带扭腰,检查头脚与下沿"
+    },
+    {
+      "start": 8.6,
       "end": 9.2,
-      "cue": "按预检方案收步，检查头脚与下沿"
+      "cue": "收尾减速:慢速扭腰走近,不跳不快速手势,幅度降半"
     },
     {
       "start": 9.2,
       "end": 10.0,
-      "cue": "锁定收尾姿势，检查定格完整性"
+      "cue": "定格停满至少0.8秒完全静止,脸正对镜头,最后一帧脸部逐项验收"
     }
   ],
   "extra_checks": [
@@ -154,9 +159,9 @@
       "start_s": 0.0,
       "first_beat_at_zero": true,
       "hits_per_0_5s": 1,
-      "hits_in_first_2s": 4,
+      "hits_in_first_2s": 3,
       "sequence": [
-        "0.00 大幅度顶胯画圈+勾手指点镜头 → 0.50 胸胯反向 body wave+甩发 → 1.00 扭腰摆胯+双手划过腰线两侧+眨眼咬唇 → 1.50 肩胸 pop+大幅顶胯定格半拍+眼神直勾镜头 → 2.00 不降速不停顿进律动"
+        "0.00 大幅度顶胯画圈+勾手指点镜头(落点后约0.15秒定格感) → 0.50 胸胯反向 body wave+甩发(落点后约0.15秒定格感) → 1.00 扭腰摆胯+双手划过腰线两侧+眨眼咬唇 → 1.50 保持扭腰姿态定格半拍+眼神直勾镜头,不叠第四个大动作 → 2.00 进律动"
       ],
       "banned": [
         "站桩",
@@ -192,13 +197,24 @@
     "wardrobe": {
       "library": "assets/wardrobe/",
       "catalog": "config/wardrobe-library.json",
-      "count": 69,
+      "count": 109,
       "priority": "user_specified>library_matching_bgm_unused>library_unused>invent",
       "pair_bgm_per_outfit": true
     },
     "bgm": {
       "status": "awaiting_upload",
       "count": 0
+    },
+    "matching": {
+      "config": "config/matching.json",
+      "rule": "用户发BGM后先定风格,再选合适服装,编舞与水泥墙与BGM+服装配套,四者同风格才生成"
+    },
+    "audio": {
+      "config": "config/audio.json",
+      "loudness_lufs": -14,
+      "true_peak_db": -1,
+      "fade_in_s": 0,
+      "fade_out_s": 0.3
     }
   },
   "acceptance": {
@@ -234,7 +250,13 @@
       "HOOK_SLOW",
       "IDLE_START",
       "HOOK_WEAK",
-      "OVER_LINE"
+      "OVER_LINE",
+      "CAM_OVER",
+      "CAM_DRIFT",
+      "WALL_DARK",
+      "IDLE_MID",
+      "TEMPO_RUSH",
+      "AUDIO_OFF"
     ],
     "report": "named_deviations_with_measured_values"
   },
