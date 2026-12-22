@@ -1,5 +1,8 @@
 # Changelog
 
+## v2.7.4 · 音频规范（2026-12-22）
+- BGM响度统一-14 LUFS,真峰值≤-1dB,开头不淡入,结尾淡出0.3秒;新增config/audio.json与references/audio.md;验收新增AUDIO_OFF。
+
 ## v2.7.3 · BGM配套总则（2026-12-22）
 - 用户发BGM后先定风格,再选合适服装,编舞(钩子/中段线/运镜)与水泥墙必须与BGM+服装配套,四者同风格才生成。
 - 新增 config/matching.json 配套矩阵与 references/matching.md;BPM动作规则与墙面同调规则一并写入。

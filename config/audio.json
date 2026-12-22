@@ -1,0 +1,12 @@
+{
+  "version": "2.7.4",
+  "loudness_lufs": -14,
+  "true_peak_db": -1,
+  "fade_in_s": 0,
+  "fade_out_s": 0.3,
+  "beat_align": "强拍0.00落点,中心强拍4-6秒",
+  "clip": "截10秒能量集中段,无歌词无对白优先",
+  "ffmpeg": "ffmpeg -i in.mp4 -i bgm.mp3 -filter_complex \"[1:a]loudnorm=I=-14:TP=-1:LRA=11,afade=t=out:st=9.7:d=0.3[a]\" -map 0:v -map \"[a]\" -c:v copy -shortest out.mp4",
+  "library": "BGM入库时测响度并标注,制作时统一调到-14 LUFS",
+  "acceptance": "出片测响度,偏差>±1 LUFS或爆音报AUDIO_OFF"
+}
