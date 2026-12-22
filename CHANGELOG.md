@@ -1,5 +1,11 @@
 # Changelog
 
+## v2.4.0 · 动作轮换系统（2026-12-22）
+- 前2秒钩子四种轮换:HOOK-A顶胯四连击/HOOK-B发丝甩头/HOOK-C手势卡点/HOOK-D转身入画,按服装类别匹配。
+- 中段三线:MID-BODY包臀线/MID-SKIRT蓬裙线/MID-QIPAO旗袍线。
+- 结尾定格六种轮换;新增7秒假停顿、踩拍走近;台账记hook_id/mid_line_id/ending,相邻两条不同钩子不同定格。
+- 新增 config/choreography.json 与 references/choreography-rotation.md。
+
 ## v2.3.0 · 50套配套服装收录版（2026-12-22）
 - 按 BGM 类别生成的 50 套配套服装（指定人物一致性、水泥墙），用户移除 7、9、10、24 与民族舞 39–44，其余 40 套逐套裁图收录服装库 WARD-070 至 WARD-109。
 - 服装库由 69 套增至 109 套；新收录每套标注类别、BGM 曲风/BPM、水泥墙、注意事项（撞款/长裙遮脚/交叉挂脖等）。
