@@ -1,0 +1,36 @@
+{
+  "version": "1.9.0",
+  "default_character_reference": "assets/character-reference.png",
+  "sha256": "4c5eb5cbc9434cbc7c1bbf3dae3269732946bc34a92f8480ba4b99e04d2f2ad7",
+  "specified_by_user": "2026-12-22",
+  "rule": "以后都用这张图做人物参考图一致性，衣服背景可以换",
+  "locked_anchors": {
+    "face": "同一张脸：脸型、五官相对位置、眉眼唇形不变",
+    "hairstyle": "棕色长发，侧分，低马尾，带碎发",
+    "makeup": "精致淡妆，自然红唇",
+    "skin_and_body": "肤色与体态比例与参考图一致",
+    "accessories": [
+      "小珍珠耳钉",
+      "细项链",
+      "左腕细手链"
+    ]
+  },
+  "changeable": [
+    "衣服（每条换新装）",
+    "鞋子（按服装配，不默认赤脚）",
+    "背景（一律水泥墙，可换不同墙型）",
+    "BPM",
+    "编舞",
+    "结尾定格"
+  ],
+  "not_carried_into_video": [
+    "参考图的姜黄色吊带裙（未指定服装时才可沿用）",
+    "参考图的室内窗帘沙发背景（一律换水泥墙）",
+    "参考图的静态站姿（定妆图须是大幅舞蹈进行时）",
+    "参考图的赤脚状态"
+  ],
+  "deviations": [
+    "FACE_DRIFT",
+    "ANCHOR_DRIFT"
+  ]
+}

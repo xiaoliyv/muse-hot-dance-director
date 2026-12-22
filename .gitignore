@@ -1,0 +1,5 @@
+assets/bgm/*.mp3
+assets/character-reference.png
+*.zip
+.DS_Store
+__pycache__/

@@ -1,0 +1,253 @@
+{
+  "version": "2.3.0",
+  "target": {
+    "duration_s": 10,
+    "fps": 24,
+    "aspect": [
+      9,
+      16
+    ]
+  },
+  "framing": {
+    "head_target": 28,
+    "head_range": [
+      26,
+      34
+    ],
+    "shoe_target": 90,
+    "step_limit": 85,
+    "half_step_limit": 90,
+    "shoe_warning": 94,
+    "shoe_pass_range": [
+      88,
+      92
+    ],
+    "person_height": 62,
+    "end_shoe_max": 94,
+    "end_head_min": 20,
+    "preflight_gate": "redo_anchor_frame_if_outside_pass_range"
+  },
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "cue": "前2秒大尺度冲击四连击:0.00 大幅度顶胯画圈+勾手指点镜头 → 0.50 胸胯反向 body wave+甩发 → 1.00 扭腰摆胯+双手划过腰线两侧+眨眼咬唇 → 1.50 肩胸 pop+大幅顶胯定格半拍+眼神直勾镜头 → 2.00 不降速不停顿进律动,擦边不违规,禁止站桩等拍小幅试探"
+    },
+    {
+      "start": 2.0,
+      "end": 3.3,
+      "cue": "第一组律动，手势清楚"
+    },
+    {
+      "start": 3.3,
+      "end": 4.6,
+      "cue": "第二组律动，微屈膝，准备转体"
+    },
+    {
+      "start": 4.6,
+      "end": 4.8,
+      "cue": "肩胯转向一侧，避免转成背面"
+    },
+    {
+      "start": 4.8,
+      "end": 5.0,
+      "cue": "躯干短停，检查是否转过头"
+    },
+    {
+      "start": 5.0,
+      "end": 5.6,
+      "cue": "越肩回眸，眼神落向镜头"
+    },
+    {
+      "start": 5.6,
+      "end": 6.6,
+      "cue": "回到正面，恢复节奏"
+    },
+    {
+      "start": 6.6,
+      "end": 7.6,
+      "cue": "正面律动，排查回眸迟到"
+    },
+    {
+      "start": 7.6,
+      "end": 9.2,
+      "cue": "按预检方案收步，检查头脚与下沿"
+    },
+    {
+      "start": 9.2,
+      "end": 10.0,
+      "cue": "锁定收尾姿势，检查封面可用性"
+    }
+  ],
+  "extra_checks": [
+    {
+      "at": 5.2,
+      "cue": "回眸是否到位，有无遮挡"
+    },
+    {
+      "at": 8.0,
+      "cue": "重点检查两只鞋是否完整"
+    },
+    {
+      "at": 8.6,
+      "cue": "检查底边余量与配饰漂移"
+    }
+  ],
+  "hard_lock": {
+    "background": "cement_wall_only",
+    "duration_s": 10.0,
+    "aspect": [
+      9,
+      16
+    ],
+    "fps": 24,
+    "speed": 1.0,
+    "first_frame": "reference_or_approved_anchor_frame_F",
+    "camera": "fixed_low_tripod_one_take_no_cut_no_zoom",
+    "head_target_pct": 28,
+    "shoe_target_pct": 90,
+    "head_range_pct": [
+      26,
+      34
+    ],
+    "shoe_pass_range_pct": [
+      88,
+      92
+    ],
+    "person_height_pct": 62,
+    "end_shoe_max_pct": 94,
+    "end_head_min_pct": 20,
+    "anchors": [
+      "hairstyle",
+      "outfit",
+      "accessories",
+      "makeup",
+      "shoes"
+    ],
+    "anchor_repeat": "verbatim_every_segment",
+    "timeline": {
+      "hook_s": [
+        0,
+        2
+      ],
+      "climax_s": 5.0,
+      "freeze_s": 9.2
+    },
+    "texture": [
+      "phone_direct",
+      "natural_noise",
+      "motion_blur_hands",
+      "pores",
+      "flyaway_hair"
+    ],
+    "texture_banned": [
+      "plastic_smoothing",
+      "studio_retouch",
+      "oily_shine",
+      "8K",
+      "cinematic"
+    ],
+    "delivery": [
+      "video",
+      "cover",
+      "caption",
+      "douyin_hashtags"
+    ],
+    "hook": {
+      "start_s": 0.0,
+      "first_beat_at_zero": true,
+      "hits_per_0_5s": 1,
+      "hits_in_first_2s": 4,
+      "sequence": [
+        "0.00 大幅度顶胯画圈+勾手指点镜头 → 0.50 胸胯反向 body wave+甩发 → 1.00 扭腰摆胯+双手划过腰线两侧+眨眼咬唇 → 1.50 肩胸 pop+大幅顶胯定格半拍+眼神直勾镜头 → 2.00 不降速不停顿进律动"
+      ],
+      "banned": [
+        "站桩",
+        "等拍",
+        "预备动作",
+        "整理衣服头发",
+        "深呼吸",
+        "走进画面",
+        "慢慢抬手",
+        "静态定妆首帧"
+      ],
+      "style": "large_amplitude_suggestive_but_compliant_adult_only",
+      "retention": "2-3s保持高强度不降速",
+      "compliance": [
+        "成年舞者专用,年龄不明确只做普通舞",
+        "服装完整不滑落不透视不掀裙摆不走光",
+        "不模拟性行为",
+        "不触碰敏感部位",
+        "不对镜头做下体挑逗动作",
+        "固定全身镜头不特写胸臀",
+        "冲击靠律动幅度眼神节奏不靠暴露"
+      ]
+    },
+    "character": {
+      "reference": "assets/character-reference.png",
+      "consistency": "same_face_hairstyle_makeup_accessories_body",
+      "changeable": [
+        "outfit",
+        "shoes",
+        "cement_wall_variant"
+      ]
+    },
+    "wardrobe": {
+      "library": "assets/wardrobe/",
+      "catalog": "config/wardrobe-library.json",
+      "count": 69,
+      "priority": "user_specified>library_matching_bgm_unused>library_unused>invent",
+      "pair_bgm_per_outfit": true
+    },
+    "bgm": {
+      "library": "assets/bgm/",
+      "catalog": "config/bgm-library.json",
+      "count": 232,
+      "priority": "library_first_pair_with_wardrobe_category",
+      "bpm": "auto_estimated_verify_by_listening"
+    }
+  },
+  "acceptance": {
+    "checkpoints_s": [
+      0,
+      0.5,
+      1,
+      1.5,
+      2,
+      3,
+      4.8,
+      5.2,
+      6.6,
+      7.6,
+      8.6,
+      9.5
+    ],
+    "deviation_codes": [
+      "FRAME_SMALL",
+      "FRAME_LARGE",
+      "HEAD_CROP",
+      "SHOE_CROP",
+      "TURN_OVER",
+      "TURN_LATE",
+      "GESTURE_MERGE",
+      "ANCHOR_DRIFT",
+      "FACE_DRIFT",
+      "OUTFIT_DRIFT",
+      "WALL_DRIFT",
+      "SQUAT",
+      "BOTTOM_BAND",
+      "BEAT_OFF",
+      "HOOK_SLOW",
+      "IDLE_START",
+      "HOOK_WEAK",
+      "OVER_LINE"
+    ],
+    "report": "named_deviations_with_measured_values"
+  },
+  "generation": {
+    "max_retries_same_prompt": 3,
+    "multi_take_only_if_quota_allows": true,
+    "on_safety_block": "change_outfit_style_do_not_retry_same",
+    "on_quota_exhausted": "stop_series_and_report"
+  }
+}

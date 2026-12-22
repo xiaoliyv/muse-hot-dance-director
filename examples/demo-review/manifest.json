@@ -1,0 +1,358 @@
+{
+  "version": "1.5.0",
+  "clip": "demo-grey-cap-street.mp4",
+  "video": {
+    "width": 720,
+    "height": 1280,
+    "rotation": 0,
+    "avg_fps": 24.0,
+    "duration_s": 10.0,
+    "duration_source": "stream",
+    "frame_count": 240,
+    "stream_index": 0
+  },
+  "target": {
+    "duration_s": 10,
+    "fps": 24,
+    "aspect": [
+      9,
+      16
+    ]
+  },
+  "mode": "default",
+  "notes": [
+    "原样片在 8 秒和末帧未能完整保留双鞋。橙色文字是本次看图记录，普通抽帧不会自动判断姿态或裁切。"
+  ],
+  "visual_review": "annotated",
+  "exported": 26,
+  "frames": [
+    {
+      "index": 0,
+      "time_s": 0.0,
+      "file": "frame_000000.jpg",
+      "checks": [
+        {
+          "target_s": 0,
+          "cue": "首帧 · 核对参考图"
+        },
+        {
+          "target_s": 0.0,
+          "cue": "首帧与参考图一致，直接起舞"
+        }
+      ],
+      "observation": "帽顶约在 27%，鞋底约在 95%。建议固定脚位。"
+    },
+    {
+      "index": 12,
+      "time_s": 0.5,
+      "file": "frame_000012.jpg",
+      "checks": [
+        {
+          "target_s": 0.5,
+          "cue": "开场动作"
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "time_s": 1.0,
+      "file": "frame_000024.jpg",
+      "checks": [
+        {
+          "target_s": 1.0,
+          "cue": "0s 前后对照"
+        },
+        {
+          "target_s": 1.0,
+          "cue": "2s 前后对照"
+        }
+      ]
+    },
+    {
+      "index": 48,
+      "time_s": 2.0,
+      "file": "frame_000048.jpg",
+      "checks": [
+        {
+          "target_s": 2.0,
+          "cue": "第一组律动，手势清楚"
+        }
+      ]
+    },
+    {
+      "index": 55,
+      "time_s": 2.291667,
+      "file": "frame_000055.jpg",
+      "checks": [
+        {
+          "target_s": 2.3,
+          "cue": "3.3s 前后对照"
+        }
+      ]
+    },
+    {
+      "index": 72,
+      "time_s": 3.0,
+      "file": "frame_000072.jpg",
+      "checks": [
+        {
+          "target_s": 3.0,
+          "cue": "2s 前后对照"
+        }
+      ]
+    },
+    {
+      "index": 79,
+      "time_s": 3.291667,
+      "file": "frame_000079.jpg",
+      "checks": [
+        {
+          "target_s": 3.3,
+          "cue": "第二组律动，微屈膝，准备转体"
+        }
+      ]
+    },
+    {
+      "index": 86,
+      "time_s": 3.583333,
+      "file": "frame_000086.jpg",
+      "checks": [
+        {
+          "target_s": 3.6,
+          "cue": "4.6s 前后对照"
+        }
+      ]
+    },
+    {
+      "index": 91,
+      "time_s": 3.791667,
+      "file": "frame_000091.jpg",
+      "checks": [
+        {
+          "target_s": 3.8,
+          "cue": "4.8s 前后对照"
+        }
+      ]
+    },
+    {
+      "index": 96,
+      "time_s": 4.0,
+      "file": "frame_000096.jpg",
+      "checks": [
+        {
+          "target_s": 4.0,
+          "cue": "5s 前后对照"
+        }
+      ]
+    },
+    {
+      "index": 103,
+      "time_s": 4.291667,
+      "file": "frame_000103.jpg",
+      "checks": [
+        {
+          "target_s": 4.3,
+          "cue": "3.3s 前后对照"
+        }
+      ]
+    },
+    {
+      "index": 110,
+      "time_s": 4.583333,
+      "file": "frame_000110.jpg",
+      "checks": [
+        {
+          "target_s": 4.6,
+          "cue": "肩胯转向一侧，避免转成背面"
+        },
+        {
+          "target_s": 4.6,
+          "cue": "5.6s 前后对照"
+        }
+      ]
+    },
+    {
+      "index": 115,
+      "time_s": 4.791667,
+      "file": "frame_000115.jpg",
+      "checks": [
+        {
+          "target_s": 4.8,
+          "cue": "躯干短停，检查是否转过头"
+        }
+      ],
+      "observation": "身体朝向偏后，面部暂时不可见。"
+    },
+    {
+      "index": 120,
+      "time_s": 5.0,
+      "file": "frame_000120.jpg",
+      "checks": [
+        {
+          "target_s": 5.0,
+          "cue": "越肩回眸，眼神落向镜头"
+        }
+      ]
+    },
+    {
+      "index": 125,
+      "time_s": 5.208333,
+      "file": "frame_000125.jpg",
+      "checks": [
+        {
+          "target_s": 5.2,
+          "cue": "回眸是否到位，有无遮挡"
+        }
+      ],
+      "observation": "已经能看到回眸，头发仍在摆动。"
+    },
+    {
+      "index": 134,
+      "time_s": 5.583333,
+      "file": "frame_000134.jpg",
+      "checks": [
+        {
+          "target_s": 5.6,
+          "cue": "4.6s 前后对照"
+        },
+        {
+          "target_s": 5.6,
+          "cue": "回到正面，恢复节奏"
+        },
+        {
+          "target_s": 5.6,
+          "cue": "6.6s 前后对照"
+        }
+      ]
+    },
+    {
+      "index": 139,
+      "time_s": 5.791667,
+      "file": "frame_000139.jpg",
+      "checks": [
+        {
+          "target_s": 5.8,
+          "cue": "4.8s 前后对照"
+        }
+      ]
+    },
+    {
+      "index": 144,
+      "time_s": 6.0,
+      "file": "frame_000144.jpg",
+      "checks": [
+        {
+          "target_s": 6.0,
+          "cue": "5s 前后对照"
+        }
+      ]
+    },
+    {
+      "index": 158,
+      "time_s": 6.583333,
+      "file": "frame_000158.jpg",
+      "checks": [
+        {
+          "target_s": 6.6,
+          "cue": "5.6s 前后对照"
+        },
+        {
+          "target_s": 6.6,
+          "cue": "正面律动，排查回眸迟到"
+        },
+        {
+          "target_s": 6.6,
+          "cue": "7.6s 前后对照"
+        }
+      ]
+    },
+    {
+      "index": 182,
+      "time_s": 7.583333,
+      "file": "frame_000182.jpg",
+      "checks": [
+        {
+          "target_s": 7.6,
+          "cue": "6.6s 前后对照"
+        },
+        {
+          "target_s": 7.6,
+          "cue": "按预检方案收步，检查头脚与下沿"
+        }
+      ]
+    },
+    {
+      "index": 192,
+      "time_s": 8.0,
+      "file": "frame_000192.jpg",
+      "checks": [
+        {
+          "target_s": 8.0,
+          "cue": "重点检查两只鞋是否完整"
+        }
+      ],
+      "observation": "双鞋完全出画。优先取消前移。"
+    },
+    {
+      "index": 197,
+      "time_s": 8.208333,
+      "file": "frame_000197.jpg",
+      "checks": [
+        {
+          "target_s": 8.2,
+          "cue": "9.2s 前后对照"
+        }
+      ]
+    },
+    {
+      "index": 206,
+      "time_s": 8.583333,
+      "file": "frame_000206.jpg",
+      "checks": [
+        {
+          "target_s": 8.6,
+          "cue": "检查底边余量与配饰漂移"
+        },
+        {
+          "target_s": 8.6,
+          "cue": "7.6s 前后对照"
+        }
+      ]
+    },
+    {
+      "index": 221,
+      "time_s": 9.208333,
+      "file": "frame_000221.jpg",
+      "checks": [
+        {
+          "target_s": 9.2,
+          "cue": "锁定收尾姿势，检查封面可用性"
+        }
+      ],
+      "observation": "手还在接近帽檐，未完全定格。"
+    },
+    {
+      "index": 228,
+      "time_s": 9.5,
+      "file": "frame_000228.jpg",
+      "checks": [
+        {
+          "target_s": 9.5,
+          "cue": "收尾动作"
+        }
+      ]
+    },
+    {
+      "index": 239,
+      "time_s": 9.958333,
+      "file": "frame_000239.jpg",
+      "checks": [
+        {
+          "target_s": 9.958333,
+          "cue": "末帧 · 检查头脚和封面"
+        }
+      ],
+      "observation": "触帽姿势清楚，但下沿切掉了部分鞋子。"
+    }
+  ]
+}

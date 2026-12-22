@@ -1,0 +1,1814 @@
+{
+  "version": "2.3.0",
+  "rule": "优先从本服装库选择衣服并搭配BGM;用户指定优先,其次库内未用且匹配BGM/季节,库内轮换用完或用户要求新款才自创",
+  "character": "assets/character-reference.png 人物锁死,只取服装不取模特脸发型背景",
+  "count": 109,
+  "items": [
+    {
+      "id": "WARD-001",
+      "name": "妲己",
+      "file": "assets/wardrobe/WARD-001-妲己.webp",
+      "original_file": "01-妲己.webp",
+      "category": "国风旗袍",
+      "bgm": {
+        "genre": "国风电子/古风卡点",
+        "bpm": 122,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W02 深灰做旧竖缝",
+      "dance_focus": "扭腰身韵+回眸",
+      "notes": [
+        "cosplay参考:只取服装,人物脸发型按默认人物锁死,道具按用户要求"
+      ]
+    },
+    {
+      "id": "WARD-002",
+      "name": "酒红针织吊带裙",
+      "file": "assets/wardrobe/WARD-002-酒红针织吊带裙.webp",
+      "original_file": "01-酒红针织吊带裙.webp",
+      "category": "针织包臀",
+      "bgm": {
+        "genre": "韩风胯舞/电子卡点",
+        "bpm": 126,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W03 暖浅灰斜阳",
+      "dance_focus": "扭腰摆胯+回眸",
+      "notes": [
+        "贴合度高:确保服装完整不滑落不走光"
+      ]
+    },
+    {
+      "id": "WARD-003",
+      "name": "黑色蕾丝抹胸裙",
+      "file": "assets/wardrobe/WARD-003-黑色蕾丝抹胸裙.webp",
+      "original_file": "01-黑色蕾丝抹胸裙.webp",
+      "category": "轻礼服",
+      "bgm": {
+        "genre": "R&B电子/氛围卡点",
+        "bpm": 120,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W11 炭灰极简",
+      "dance_focus": "body wave+扭腰",
+      "notes": [
+        "贴合度高:确保服装完整不滑落不走光"
+      ]
+    },
+    {
+      "id": "WARD-004",
+      "name": "灰白条纹短裤套装",
+      "file": "assets/wardrobe/WARD-004-灰白条纹短裤套装.webp",
+      "original_file": "02-灰白条纹短裤套装.webp",
+      "category": "街头甜酷",
+      "bgm": {
+        "genre": "Hip-hop/陷阱卡点",
+        "bpm": 124,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W06 浅灰斑驳水渍",
+      "dance_focus": "顶胯画圈+肩pop",
+      "notes": []
+    },
+    {
+      "id": "WARD-005",
+      "name": "王昭君",
+      "file": "assets/wardrobe/WARD-005-王昭君.webp",
+      "original_file": "02-王昭君.webp",
+      "category": "国风旗袍",
+      "bgm": {
+        "genre": "国风电子/古风卡点",
+        "bpm": 122,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W02 深灰做旧竖缝",
+      "dance_focus": "扭腰身韵+回眸",
+      "notes": [
+        "cosplay参考:只取服装,人物脸发型按默认人物锁死,道具按用户要求"
+      ]
+    },
+    {
+      "id": "WARD-006",
+      "name": "粉色碎花蛋糕裙",
+      "file": "assets/wardrobe/WARD-006-粉色碎花蛋糕裙.webp",
+      "original_file": "02-粉色碎花蛋糕裙.webp",
+      "category": "甜美蓬蓬",
+      "bgm": {
+        "genre": "甜美电子/流行卡点",
+        "bpm": 124,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W09 暖灰树影",
+      "dance_focus": "摆胯转圈感+眨眼",
+      "notes": []
+    },
+    {
+      "id": "WARD-007",
+      "name": "甜酷街头风",
+      "file": "assets/wardrobe/WARD-007-甜酷街头风.webp",
+      "original_file": "03-甜酷街头风.webp",
+      "category": "街头甜酷",
+      "bgm": {
+        "genre": "Hip-hop/陷阱卡点",
+        "bpm": 124,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W06 浅灰斑驳水渍",
+      "dance_focus": "顶胯画圈+肩pop",
+      "notes": []
+    },
+    {
+      "id": "WARD-008",
+      "name": "红色改良旗袍",
+      "file": "assets/wardrobe/WARD-008-红色改良旗袍.webp",
+      "original_file": "03-红色改良旗袍.webp",
+      "category": "国风旗袍",
+      "bgm": {
+        "genre": "国风电子/古风卡点",
+        "bpm": 122,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W02 深灰做旧竖缝",
+      "dance_focus": "扭腰身韵+回眸",
+      "notes": []
+    },
+    {
+      "id": "WARD-009",
+      "name": "貂蝉",
+      "file": "assets/wardrobe/WARD-009-貂蝉.webp",
+      "original_file": "03-貂蝉.webp",
+      "category": "国风旗袍",
+      "bgm": {
+        "genre": "国风电子/古风卡点",
+        "bpm": 122,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W02 深灰做旧竖缝",
+      "dance_focus": "扭腰身韵+回眸",
+      "notes": [
+        "cosplay参考:只取服装,人物脸发型按默认人物锁死,道具按用户要求"
+      ]
+    },
+    {
+      "id": "WARD-010",
+      "name": "酒红亮片抹胸裙",
+      "file": "assets/wardrobe/WARD-010-酒红亮片抹胸裙.webp",
+      "original_file": "03-酒红亮片抹胸裙.webp",
+      "category": "轻礼服",
+      "bgm": {
+        "genre": "R&B电子/氛围卡点",
+        "bpm": 120,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W11 炭灰极简",
+      "dance_focus": "body wave+扭腰",
+      "notes": [
+        "贴合度高:确保服装完整不滑落不走光"
+      ]
+    },
+    {
+      "id": "WARD-011",
+      "name": "黑色针织吊带裙",
+      "file": "assets/wardrobe/WARD-011-黑色针织吊带裙.webp",
+      "original_file": "03-黑色针织吊带裙.webp",
+      "category": "针织包臀",
+      "bgm": {
+        "genre": "韩风胯舞/电子卡点",
+        "bpm": 126,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W03 暖浅灰斜阳",
+      "dance_focus": "扭腰摆胯+回眸",
+      "notes": [
+        "贴合度高:确保服装完整不滑落不走光"
+      ]
+    },
+    {
+      "id": "WARD-012",
+      "name": "公孙离",
+      "file": "assets/wardrobe/WARD-012-公孙离.webp",
+      "original_file": "04-公孙离.webp",
+      "category": "国风旗袍",
+      "bgm": {
+        "genre": "国风电子/古风卡点",
+        "bpm": 122,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W02 深灰做旧竖缝",
+      "dance_focus": "扭腰身韵+回眸",
+      "notes": [
+        "cosplay参考:只取服装,人物脸发型按默认人物锁死,道具按用户要求"
+      ]
+    },
+    {
+      "id": "WARD-013",
+      "name": "浅蓝芭蕾蓬蓬裙",
+      "file": "assets/wardrobe/WARD-013-浅蓝芭蕾蓬蓬裙.webp",
+      "original_file": "04-浅蓝芭蕾蓬蓬裙.webp",
+      "category": "甜美蓬蓬",
+      "bgm": {
+        "genre": "甜美电子/流行卡点",
+        "bpm": 124,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W09 暖灰树影",
+      "dance_focus": "摆胯转圈感+眨眼",
+      "notes": []
+    },
+    {
+      "id": "WARD-014",
+      "name": "浅蓝针织吊带裙",
+      "file": "assets/wardrobe/WARD-014-浅蓝针织吊带裙.webp",
+      "original_file": "04-浅蓝针织吊带裙.webp",
+      "category": "针织包臀",
+      "bgm": {
+        "genre": "韩风胯舞/电子卡点",
+        "bpm": 126,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W03 暖浅灰斜阳",
+      "dance_focus": "扭腰摆胯+回眸",
+      "notes": [
+        "贴合度高:确保服装完整不滑落不走光"
+      ]
+    },
+    {
+      "id": "WARD-015",
+      "name": "白色蕾丝初恋裙",
+      "file": "assets/wardrobe/WARD-015-白色蕾丝初恋裙.webp",
+      "original_file": "04-白色蕾丝初恋裙.webp",
+      "category": "甜美蓬蓬",
+      "bgm": {
+        "genre": "甜美电子/流行卡点",
+        "bpm": 124,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W09 暖灰树影",
+      "dance_focus": "摆胯转圈感+眨眼",
+      "notes": []
+    },
+    {
+      "id": "WARD-016",
+      "name": "银色水钻吊带裙",
+      "file": "assets/wardrobe/WARD-016-银色水钻吊带裙.webp",
+      "original_file": "04-银色水钻吊带裙.webp",
+      "category": "轻礼服",
+      "bgm": {
+        "genre": "R&B电子/氛围卡点",
+        "bpm": 120,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W11 炭灰极简",
+      "dance_focus": "body wave+扭腰",
+      "notes": [
+        "贴合度高:确保服装完整不滑落不走光"
+      ]
+    },
+    {
+      "id": "WARD-017",
+      "name": "黑上衣牛仔短裤",
+      "file": "assets/wardrobe/WARD-017-黑上衣牛仔短裤.webp",
+      "original_file": "04-黑上衣牛仔短裤.webp",
+      "category": "街头甜酷",
+      "bgm": {
+        "genre": "Hip-hop/陷阱卡点",
+        "bpm": 124,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W06 浅灰斑驳水渍",
+      "dance_focus": "顶胯画圈+肩pop",
+      "notes": []
+    },
+    {
+      "id": "WARD-018",
+      "name": "圣诞女郎",
+      "file": "assets/wardrobe/WARD-018-圣诞女郎.webp",
+      "original_file": "05-圣诞女郎.webp",
+      "category": "节日",
+      "bgm": {
+        "genre": "圣诞电子/节日卡点",
+        "bpm": 126,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W12 浅米灰小灯",
+      "dance_focus": "节日四连击+比心",
+      "notes": [
+        "贴合度高:确保服装完整不滑落不走光"
+      ]
+    },
+    {
+      "id": "WARD-019",
+      "name": "墨绿单肩包臀裙",
+      "file": "assets/wardrobe/WARD-019-墨绿单肩包臀裙.webp",
+      "original_file": "05-墨绿单肩包臀裙.webp",
+      "category": "针织包臀",
+      "bgm": {
+        "genre": "韩风胯舞/电子卡点",
+        "bpm": 126,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W03 暖浅灰斜阳",
+      "dance_focus": "扭腰摆胯+回眸",
+      "notes": [
+        "贴合度高:确保服装完整不滑落不走光"
+      ]
+    },
+    {
+      "id": "WARD-020",
+      "name": "奶白方领针织裙",
+      "file": "assets/wardrobe/WARD-020-奶白方领针织裙.webp",
+      "original_file": "05-奶白方领针织裙.webp",
+      "category": "针织包臀",
+      "bgm": {
+        "genre": "韩风胯舞/电子卡点",
+        "bpm": 126,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W03 暖浅灰斜阳",
+      "dance_focus": "扭腰摆胯+回眸",
+      "notes": []
+    },
+    {
+      "id": "WARD-021",
+      "name": "孙尚香",
+      "file": "assets/wardrobe/WARD-021-孙尚香.webp",
+      "original_file": "05-孙尚香.webp",
+      "category": "国风旗袍",
+      "bgm": {
+        "genre": "国风电子/古风卡点",
+        "bpm": 122,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W02 深灰做旧竖缝",
+      "dance_focus": "扭腰身韵+回眸",
+      "notes": [
+        "cosplay参考:只取服装,人物脸发型按默认人物锁死,道具按用户要求"
+      ]
+    },
+    {
+      "id": "WARD-022",
+      "name": "白色蕾丝套装",
+      "file": "assets/wardrobe/WARD-022-白色蕾丝套装.webp",
+      "original_file": "05-白色蕾丝套装.webp",
+      "category": "轻礼服",
+      "bgm": {
+        "genre": "R&B电子/氛围卡点",
+        "bpm": 120,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W11 炭灰极简",
+      "dance_focus": "body wave+扭腰",
+      "notes": []
+    },
+    {
+      "id": "WARD-023",
+      "name": "黑白女仆蕾丝",
+      "file": "assets/wardrobe/WARD-023-黑白女仆蕾丝.webp",
+      "original_file": "05-黑白女仆蕾丝.webp",
+      "category": "女仆甜酷",
+      "bgm": {
+        "genre": "甜辣电子/宅舞卡点",
+        "bpm": 128,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W08 中灰格纹拼缝",
+      "dance_focus": "肩胯律动+猫爪手势",
+      "notes": [
+        "贴合度高:确保服装完整不滑落不走光"
+      ]
+    },
+    {
+      "id": "WARD-024",
+      "name": "小乔",
+      "file": "assets/wardrobe/WARD-024-小乔.webp",
+      "original_file": "06-小乔.webp",
+      "category": "国风旗袍",
+      "bgm": {
+        "genre": "国风电子/古风卡点",
+        "bpm": 122,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W02 深灰做旧竖缝",
+      "dance_focus": "扭腰身韵+回眸",
+      "notes": [
+        "cosplay参考:只取服装,人物脸发型按默认人物锁死,道具按用户要求"
+      ]
+    },
+    {
+      "id": "WARD-025",
+      "name": "紫色包臀裙",
+      "file": "assets/wardrobe/WARD-025-紫色包臀裙.webp",
+      "original_file": "06-紫色包臀裙.webp",
+      "category": "针织包臀",
+      "bgm": {
+        "genre": "韩风胯舞/电子卡点",
+        "bpm": 126,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W03 暖浅灰斜阳",
+      "dance_focus": "扭腰摆胯+回眸",
+      "notes": [
+        "贴合度高:确保服装完整不滑落不走光"
+      ]
+    },
+    {
+      "id": "WARD-026",
+      "name": "紫色挂脖针织裙",
+      "file": "assets/wardrobe/WARD-026-紫色挂脖针织裙.webp",
+      "original_file": "06-紫色挂脖针织裙.webp",
+      "category": "针织包臀",
+      "bgm": {
+        "genre": "韩风胯舞/电子卡点",
+        "bpm": 126,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W03 暖浅灰斜阳",
+      "dance_focus": "扭腰摆胯+回眸",
+      "notes": []
+    },
+    {
+      "id": "WARD-027",
+      "name": "紫色碎花蛋糕裙",
+      "file": "assets/wardrobe/WARD-027-紫色碎花蛋糕裙.webp",
+      "original_file": "06-紫色碎花蛋糕裙.webp",
+      "category": "甜美蓬蓬",
+      "bgm": {
+        "genre": "甜美电子/流行卡点",
+        "bpm": 124,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W09 暖灰树影",
+      "dance_focus": "摆胯转圈感+眨眼",
+      "notes": []
+    },
+    {
+      "id": "WARD-028",
+      "name": "JK短衬衫",
+      "file": "assets/wardrobe/WARD-028-JK短衬衫.webp",
+      "original_file": "07-JK短衬衫.webp",
+      "category": "学院女团",
+      "bgm": {
+        "genre": "K-pop女团卡点",
+        "bpm": 126,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W01 浅灰横缝",
+      "dance_focus": "女团肩胯+点镜头",
+      "notes": []
+    },
+    {
+      "id": "WARD-029",
+      "name": "大乔",
+      "file": "assets/wardrobe/WARD-029-大乔.webp",
+      "original_file": "07-大乔.webp",
+      "category": "国风旗袍",
+      "bgm": {
+        "genre": "国风电子/古风卡点",
+        "bpm": 122,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W02 深灰做旧竖缝",
+      "dance_focus": "扭腰身韵+回眸",
+      "notes": [
+        "cosplay参考:只取服装,人物脸发型按默认人物锁死,道具按用户要求"
+      ]
+    },
+    {
+      "id": "WARD-030",
+      "name": "灰色街头风",
+      "file": "assets/wardrobe/WARD-030-灰色街头风.webp",
+      "original_file": "07-灰色街头风.webp",
+      "category": "街头甜酷",
+      "bgm": {
+        "genre": "Hip-hop/陷阱卡点",
+        "bpm": 124,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W06 浅灰斑驳水渍",
+      "dance_focus": "顶胯画圈+肩pop",
+      "notes": []
+    },
+    {
+      "id": "WARD-031",
+      "name": "眼镜OL短裤",
+      "file": "assets/wardrobe/WARD-031-眼镜OL短裤.webp",
+      "original_file": "07-眼镜OL短裤.webp",
+      "category": "街头甜酷",
+      "bgm": {
+        "genre": "Hip-hop/陷阱卡点",
+        "bpm": 124,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W06 浅灰斑驳水渍",
+      "dance_focus": "顶胯画圈+肩pop",
+      "notes": []
+    },
+    {
+      "id": "WARD-032",
+      "name": "黑色抹胸裙",
+      "file": "assets/wardrobe/WARD-032-黑色抹胸裙.webp",
+      "original_file": "07-黑色抹胸裙.webp",
+      "category": "针织包臀",
+      "bgm": {
+        "genre": "韩风胯舞/电子卡点",
+        "bpm": 126,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W03 暖浅灰斜阳",
+      "dance_focus": "扭腰摆胯+回眸",
+      "notes": [
+        "贴合度高:确保服装完整不滑落不走光"
+      ]
+    },
+    {
+      "id": "WARD-033",
+      "name": "正红交叉吊带针织裙",
+      "file": "assets/wardrobe/WARD-033-正红交叉吊带针织裙.webp",
+      "original_file": "08-正红交叉吊带针织裙.webp",
+      "category": "针织包臀",
+      "bgm": {
+        "genre": "韩风胯舞/电子卡点",
+        "bpm": 126,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W03 暖浅灰斜阳",
+      "dance_focus": "扭腰摆胯+回眸",
+      "notes": [
+        "贴合度高:确保服装完整不滑落不走光"
+      ]
+    },
+    {
+      "id": "WARD-034",
+      "name": "瑶",
+      "file": "assets/wardrobe/WARD-034-瑶.webp",
+      "original_file": "08-瑶.webp",
+      "category": "国风旗袍",
+      "bgm": {
+        "genre": "国风电子/古风卡点",
+        "bpm": 122,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W02 深灰做旧竖缝",
+      "dance_focus": "扭腰身韵+回眸",
+      "notes": [
+        "cosplay参考:只取服装,人物脸发型按默认人物锁死,道具按用户要求"
+      ]
+    },
+    {
+      "id": "WARD-035",
+      "name": "粉白女仆",
+      "file": "assets/wardrobe/WARD-035-粉白女仆.webp",
+      "original_file": "08-粉白女仆.webp",
+      "category": "女仆甜酷",
+      "bgm": {
+        "genre": "甜辣电子/宅舞卡点",
+        "bpm": 128,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W08 中灰格纹拼缝",
+      "dance_focus": "肩胯律动+猫爪手势",
+      "notes": [
+        "贴合度高:确保服装完整不滑落不走光"
+      ]
+    },
+    {
+      "id": "WARD-036",
+      "name": "粉色猫耳裙",
+      "file": "assets/wardrobe/WARD-036-粉色猫耳裙.webp",
+      "original_file": "09-粉色猫耳裙.webp",
+      "category": "女仆甜酷",
+      "bgm": {
+        "genre": "甜辣电子/宅舞卡点",
+        "bpm": 128,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W08 中灰格纹拼缝",
+      "dance_focus": "肩胯律动+猫爪手势",
+      "notes": [
+        "cosplay参考:只取服装,人物脸发型按默认人物锁死,道具按用户要求"
+      ]
+    },
+    {
+      "id": "WARD-037",
+      "name": "西施",
+      "file": "assets/wardrobe/WARD-037-西施.webp",
+      "original_file": "09-西施.webp",
+      "category": "国风旗袍",
+      "bgm": {
+        "genre": "国风电子/古风卡点",
+        "bpm": 122,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W02 深灰做旧竖缝",
+      "dance_focus": "扭腰身韵+回眸",
+      "notes": [
+        "cosplay参考:只取服装,人物脸发型按默认人物锁死,道具按用户要求"
+      ]
+    },
+    {
+      "id": "WARD-038",
+      "name": "黑色链条镂空裙",
+      "file": "assets/wardrobe/WARD-038-黑色链条镂空裙.webp",
+      "original_file": "09-黑色链条镂空裙.webp",
+      "category": "针织包臀",
+      "bgm": {
+        "genre": "韩风胯舞/电子卡点",
+        "bpm": 126,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W03 暖浅灰斜阳",
+      "dance_focus": "扭腰摆胯+回眸",
+      "notes": [
+        "贴合度高:确保服装完整不滑落不走光"
+      ]
+    },
+    {
+      "id": "WARD-039",
+      "name": "杨玉环",
+      "file": "assets/wardrobe/WARD-039-杨玉环.webp",
+      "original_file": "10-杨玉环.webp",
+      "category": "国风旗袍",
+      "bgm": {
+        "genre": "国风电子/古风卡点",
+        "bpm": 122,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W02 深灰做旧竖缝",
+      "dance_focus": "扭腰身韵+回眸",
+      "notes": [
+        "cosplay参考:只取服装,人物脸发型按默认人物锁死,道具按用户要求"
+      ]
+    },
+    {
+      "id": "WARD-040",
+      "name": "白金短旗袍",
+      "file": "assets/wardrobe/WARD-040-白金短旗袍.webp",
+      "original_file": "10-白金短旗袍.webp",
+      "category": "国风旗袍",
+      "bgm": {
+        "genre": "国风电子/古风卡点",
+        "bpm": 122,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W02 深灰做旧竖缝",
+      "dance_focus": "扭腰身韵+回眸",
+      "notes": []
+    },
+    {
+      "id": "WARD-041",
+      "name": "薄荷绿针织吊带裙",
+      "file": "assets/wardrobe/WARD-041-薄荷绿针织吊带裙.webp",
+      "original_file": "10-薄荷绿针织吊带裙.webp",
+      "category": "针织包臀",
+      "bgm": {
+        "genre": "韩风胯舞/电子卡点",
+        "bpm": 126,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W03 暖浅灰斜阳",
+      "dance_focus": "扭腰摆胯+回眸",
+      "notes": [
+        "贴合度高:确保服装完整不滑落不走光"
+      ]
+    },
+    {
+      "id": "WARD-042",
+      "name": "香槟蕾丝吊带裙",
+      "file": "assets/wardrobe/WARD-042-香槟蕾丝吊带裙.webp",
+      "original_file": "10-香槟蕾丝吊带裙.webp",
+      "category": "轻礼服",
+      "bgm": {
+        "genre": "R&B电子/氛围卡点",
+        "bpm": 120,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W11 炭灰极简",
+      "dance_focus": "body wave+扭腰",
+      "notes": [
+        "贴合度高:确保服装完整不滑落不走光"
+      ]
+    },
+    {
+      "id": "WARD-043",
+      "name": "黑色高开衩长裙",
+      "file": "assets/wardrobe/WARD-043-黑色高开衩长裙.webp",
+      "original_file": "10-黑色高开衩长裙.webp",
+      "category": "针织包臀",
+      "bgm": {
+        "genre": "韩风胯舞/电子卡点",
+        "bpm": 126,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W03 暖浅灰斜阳",
+      "dance_focus": "扭腰摆胯+回眸",
+      "notes": [
+        "贴合度高:确保服装完整不滑落不走光"
+      ]
+    },
+    {
+      "id": "WARD-044",
+      "name": "白色荷叶边套装",
+      "file": "assets/wardrobe/WARD-044-白色荷叶边套装.webp",
+      "original_file": "11-白色荷叶边套装.webp",
+      "category": "甜美蓬蓬",
+      "bgm": {
+        "genre": "甜美电子/流行卡点",
+        "bpm": 124,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W09 暖灰树影",
+      "dance_focus": "摆胯转圈感+眨眼",
+      "notes": []
+    },
+    {
+      "id": "WARD-045",
+      "name": "黑白拼色牛仔短裤",
+      "file": "assets/wardrobe/WARD-045-黑白拼色牛仔短裤.webp",
+      "original_file": "12-黑白拼色牛仔短裤.webp",
+      "category": "街头甜酷",
+      "bgm": {
+        "genre": "Hip-hop/陷阱卡点",
+        "bpm": 124,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W06 浅灰斑驳水渍",
+      "dance_focus": "顶胯画圈+肩pop",
+      "notes": []
+    },
+    {
+      "id": "WARD-046",
+      "name": "卡其荡领裙",
+      "file": "assets/wardrobe/WARD-046-卡其荡领裙.webp",
+      "original_file": "13-卡其荡领裙.webp",
+      "category": "针织包臀",
+      "bgm": {
+        "genre": "韩风胯舞/电子卡点",
+        "bpm": 126,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W03 暖浅灰斜阳",
+      "dance_focus": "扭腰摆胯+回眸",
+      "notes": []
+    },
+    {
+      "id": "WARD-047",
+      "name": "珍珠流苏礼服裙",
+      "file": "assets/wardrobe/WARD-047-珍珠流苏礼服裙.webp",
+      "original_file": "13-珍珠流苏礼服裙.webp",
+      "category": "轻礼服",
+      "bgm": {
+        "genre": "R&B电子/氛围卡点",
+        "bpm": 120,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W11 炭灰极简",
+      "dance_focus": "body wave+扭腰",
+      "notes": []
+    },
+    {
+      "id": "WARD-048",
+      "name": "圣诞丝绒裙",
+      "file": "assets/wardrobe/WARD-048-圣诞丝绒裙.webp",
+      "original_file": "14-圣诞丝绒裙.webp",
+      "category": "节日",
+      "bgm": {
+        "genre": "圣诞电子/节日卡点",
+        "bpm": 126,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W12 浅米灰小灯",
+      "dance_focus": "节日四连击+比心",
+      "notes": []
+    },
+    {
+      "id": "WARD-049",
+      "name": "奶油吊带荷叶裙",
+      "file": "assets/wardrobe/WARD-049-奶油吊带荷叶裙.webp",
+      "original_file": "15-奶油吊带荷叶裙.webp",
+      "category": "甜美蓬蓬",
+      "bgm": {
+        "genre": "甜美电子/流行卡点",
+        "bpm": 124,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W09 暖灰树影",
+      "dance_focus": "摆胯转圈感+眨眼",
+      "notes": [
+        "贴合度高:确保服装完整不滑落不走光"
+      ]
+    },
+    {
+      "id": "WARD-050",
+      "name": "猫耳女仆",
+      "file": "assets/wardrobe/WARD-050-猫耳女仆.webp",
+      "original_file": "15-猫耳女仆.webp",
+      "category": "女仆甜酷",
+      "bgm": {
+        "genre": "甜辣电子/宅舞卡点",
+        "bpm": 128,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W08 中灰格纹拼缝",
+      "dance_focus": "肩胯律动+猫爪手势",
+      "notes": [
+        "贴合度高:确保服装完整不滑落不走光",
+        "cosplay参考:只取服装,人物脸发型按默认人物锁死,道具按用户要求"
+      ]
+    },
+    {
+      "id": "WARD-051",
+      "name": "黑上衣白百褶裙",
+      "file": "assets/wardrobe/WARD-051-黑上衣白百褶裙.webp",
+      "original_file": "16-黑上衣白百褶裙.webp",
+      "category": "学院女团",
+      "bgm": {
+        "genre": "K-pop女团卡点",
+        "bpm": 126,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W01 浅灰横缝",
+      "dance_focus": "女团肩胯+点镜头",
+      "notes": []
+    },
+    {
+      "id": "WARD-052",
+      "name": "白色改良旗袍女仆",
+      "file": "assets/wardrobe/WARD-052-白色改良旗袍女仆.webp",
+      "original_file": "17-白色改良旗袍女仆.webp",
+      "category": "国风旗袍",
+      "bgm": {
+        "genre": "国风电子/古风卡点",
+        "bpm": 122,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W02 深灰做旧竖缝",
+      "dance_focus": "扭腰身韵+回眸",
+      "notes": [
+        "贴合度高:确保服装完整不滑落不走光"
+      ]
+    },
+    {
+      "id": "WARD-053",
+      "name": "粉色碎花荷叶裙",
+      "file": "assets/wardrobe/WARD-053-粉色碎花荷叶裙.webp",
+      "original_file": "17-粉色碎花荷叶裙.webp",
+      "category": "甜美蓬蓬",
+      "bgm": {
+        "genre": "甜美电子/流行卡点",
+        "bpm": 124,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W09 暖灰树影",
+      "dance_focus": "摆胯转圈感+眨眼",
+      "notes": []
+    },
+    {
+      "id": "WARD-054",
+      "name": "水钻挂脖裙",
+      "file": "assets/wardrobe/WARD-054-水钻挂脖裙.webp",
+      "original_file": "20-水钻挂脖裙.webp",
+      "category": "轻礼服",
+      "bgm": {
+        "genre": "R&B电子/氛围卡点",
+        "bpm": 120,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W11 炭灰极简",
+      "dance_focus": "body wave+扭腰",
+      "notes": []
+    },
+    {
+      "id": "WARD-055",
+      "name": "黑白女仆装",
+      "file": "assets/wardrobe/WARD-055-黑白女仆装.jpg",
+      "original_file": "cover_副本.jpg",
+      "category": "女仆甜酷",
+      "bgm": {
+        "genre": "甜辣电子/宅舞卡点",
+        "bpm": 128,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W08 中灰格纹拼缝",
+      "dance_focus": "肩胯律动+猫爪手势",
+      "notes": [
+        "贴合度高:确保服装完整不滑落不走光"
+      ]
+    },
+    {
+      "id": "WARD-056",
+      "name": "粉色猫耳女仆装",
+      "file": "assets/wardrobe/WARD-056-粉色猫耳女仆装.jpg",
+      "original_file": "cover_副本2.jpg",
+      "category": "女仆甜酷",
+      "bgm": {
+        "genre": "甜辣电子/宅舞卡点",
+        "bpm": 128,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W08 中灰格纹拼缝",
+      "dance_focus": "肩胯律动+猫爪手势",
+      "notes": [
+        "贴合度高:确保服装完整不滑落不走光",
+        "cosplay参考:只取服装,人物脸发型按默认人物锁死,道具按用户要求"
+      ]
+    },
+    {
+      "id": "WARD-057",
+      "name": "藏青民族风套装",
+      "file": "assets/wardrobe/WARD-057-藏青民族风套装.webp",
+      "original_file": "media-generation-9-16-28-90-cgi-logo-0-bb99c51a-e1f4-42eb-8e34-129445310e11.webp",
+      "category": "国风旗袍",
+      "bgm": {
+        "genre": "国风电子/古风卡点",
+        "bpm": 122,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W02 深灰做旧竖缝",
+      "dance_focus": "扭腰身韵+回眸",
+      "notes": []
+    },
+    {
+      "id": "WARD-058",
+      "name": "黑色长袖连体衣",
+      "file": "assets/wardrobe/WARD-058-黑色长袖连体衣.webp",
+      "original_file": "media-generation-9-16-ai-28-90-cgi-logo-0-00dc391a-f2b1-4d29-8779-4bd8fd37d878.webp",
+      "category": "连体律动",
+      "bgm": {
+        "genre": "电子舞曲/律动卡点",
+        "bpm": 126,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W04 冷灰模板孔",
+      "dance_focus": "body wave+顶胯",
+      "notes": []
+    },
+    {
+      "id": "WARD-059",
+      "name": "粉色芭蕾蓬蓬裙",
+      "file": "assets/wardrobe/WARD-059-粉色芭蕾蓬蓬裙.webp",
+      "original_file": "media-generation-9-16-ai-28-90-cgi-logo-0-184eef08-bd42-4c23-abc2-21bfbb7a0f0b.webp",
+      "category": "甜美蓬蓬",
+      "bgm": {
+        "genre": "甜美电子/流行卡点",
+        "bpm": 124,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W09 暖灰树影",
+      "dance_focus": "摆胯转圈感+眨眼",
+      "notes": []
+    },
+    {
+      "id": "WARD-060",
+      "name": "正红单肩包臀裙",
+      "file": "assets/wardrobe/WARD-060-正红单肩包臀裙.webp",
+      "original_file": "media-generation-9-16-ai-28-90-cgi-logo-0-61311cfc-f975-4ccb-8fda-6c410069c75c.webp",
+      "category": "针织包臀",
+      "bgm": {
+        "genre": "韩风胯舞/电子卡点",
+        "bpm": 126,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W03 暖浅灰斜阳",
+      "dance_focus": "扭腰摆胯+回眸",
+      "notes": [
+        "贴合度高:确保服装完整不滑落不走光"
+      ]
+    },
+    {
+      "id": "WARD-061",
+      "name": "粉色吊带包臀裙",
+      "file": "assets/wardrobe/WARD-061-粉色吊带包臀裙.webp",
+      "original_file": "media-generation-9-16-ai-28-90-cgi-logo-0-6b8fec4c-2a9e-4529-8266-35db51b5dc28.webp",
+      "category": "针织包臀",
+      "bgm": {
+        "genre": "韩风胯舞/电子卡点",
+        "bpm": 126,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W03 暖浅灰斜阳",
+      "dance_focus": "扭腰摆胯+回眸",
+      "notes": [
+        "贴合度高:确保服装完整不滑落不走光"
+      ]
+    },
+    {
+      "id": "WARD-062",
+      "name": "奶白露脐针织浅牛仔短裙",
+      "file": "assets/wardrobe/WARD-062-奶白露脐针织浅牛仔短裙.webp",
+      "original_file": "media-generation-9-16-ai-28-90-cgi-logo-0-93a1865b-7822-4ffd-8405-38c07b0ec8cf.webp",
+      "category": "街头甜酷",
+      "bgm": {
+        "genre": "Hip-hop/陷阱卡点",
+        "bpm": 124,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W06 浅灰斑驳水渍",
+      "dance_focus": "顶胯画圈+肩pop",
+      "notes": []
+    },
+    {
+      "id": "WARD-063",
+      "name": "浅蓝衬衫白百褶裙",
+      "file": "assets/wardrobe/WARD-063-浅蓝衬衫白百褶裙.webp",
+      "original_file": "media-generation-9-16-ai-28-90-cgi-logo-0-a0189bb7-e947-4285-b41a-7f5afd814a62.webp",
+      "category": "学院女团",
+      "bgm": {
+        "genre": "K-pop女团卡点",
+        "bpm": 126,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W01 浅灰横缝",
+      "dance_focus": "女团肩胯+点镜头",
+      "notes": []
+    },
+    {
+      "id": "WARD-064",
+      "name": "奶白一字肩灰百褶裙",
+      "file": "assets/wardrobe/WARD-064-奶白一字肩灰百褶裙.webp",
+      "original_file": "media-generation-9-16-ai-28-90-cgi-logo-0-b5f5e4b9-89b8-48e4-8c07-a0e44e6c71cf.webp",
+      "category": "学院女团",
+      "bgm": {
+        "genre": "K-pop女团卡点",
+        "bpm": 126,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W01 浅灰横缝",
+      "dance_focus": "女团肩胯+点镜头",
+      "notes": []
+    },
+    {
+      "id": "WARD-065",
+      "name": "卡其挂脖连体衣",
+      "file": "assets/wardrobe/WARD-065-卡其挂脖连体衣.webp",
+      "original_file": "media-generation-9-16-ai-28-90-cgi-logo-0-d11d0951-5632-45f5-9fa7-796b592d56d8.webp",
+      "category": "连体律动",
+      "bgm": {
+        "genre": "电子舞曲/律动卡点",
+        "bpm": 126,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W04 冷灰模板孔",
+      "dance_focus": "body wave+顶胯",
+      "notes": []
+    },
+    {
+      "id": "WARD-066",
+      "name": "黑金纹短旗袍",
+      "file": "assets/wardrobe/WARD-066-黑金纹短旗袍.webp",
+      "original_file": "media-generation-9-16-coser-ai-28-90-cgi-logo-0-550b93d3-095e-4059-ad4e-8400974733db.webp",
+      "category": "国风旗袍",
+      "bgm": {
+        "genre": "国风电子/古风卡点",
+        "bpm": 122,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W02 深灰做旧竖缝",
+      "dance_focus": "扭腰身韵+回眸",
+      "notes": []
+    },
+    {
+      "id": "WARD-067",
+      "name": "红白啦啦队装",
+      "file": "assets/wardrobe/WARD-067-红白啦啦队装.webp",
+      "original_file": "media-generation-9-16-coser-ai-28-90-cgi-logo-0-f0d90db9-e9a2-4181-82f1-b1380d2b0924.webp",
+      "category": "学院女团",
+      "bgm": {
+        "genre": "K-pop女团卡点",
+        "bpm": 126,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W01 浅灰横缝",
+      "dance_focus": "女团肩胯+点镜头",
+      "notes": []
+    },
+    {
+      "id": "WARD-068",
+      "name": "粉色猫耳女仆装B",
+      "file": "assets/wardrobe/WARD-068-粉色猫耳女仆装B.webp",
+      "original_file": "media-generation-9-16-cosplay-coser-ai-cosplay-0-49ace697-8d35-4bd3-9eb0-28cc89ecbbe4.webp",
+      "category": "女仆甜酷",
+      "bgm": {
+        "genre": "甜辣电子/宅舞卡点",
+        "bpm": 128,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W08 中灰格纹拼缝",
+      "dance_focus": "肩胯律动+猫爪手势",
+      "notes": [
+        "贴合度高:确保服装完整不滑落不走光",
+        "cosplay参考:只取服装,人物脸发型按默认人物锁死,道具按用户要求"
+      ]
+    },
+    {
+      "id": "WARD-069",
+      "name": "红黑机车短裙长靴",
+      "file": "assets/wardrobe/WARD-069-红黑机车短裙长靴.webp",
+      "original_file": "media-generation-9-16-cosplay-coser-ai-cosplay-0-6860bbcd-358e-48c3-94fc-47d5e62de714.webp",
+      "category": "街头甜酷",
+      "bgm": {
+        "genre": "Hip-hop/陷阱卡点",
+        "bpm": 124,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W06 浅灰斑驳水渍",
+      "dance_focus": "顶胯画圈+肩pop",
+      "notes": []
+    },
+    {
+      "id": "WARD-070",
+      "name": "克莱因蓝挂脖白百褶裙",
+      "file": "assets/wardrobe/WARD-070-克莱因蓝挂脖白百褶裙.webp",
+      "original_file": "50套选择图编号1",
+      "category": "学院女团",
+      "bgm": {
+        "genre": "女团卡点",
+        "bpm": 126,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W01 浅灰横缝",
+      "dance_focus": "前2秒四连击+约5秒回眸",
+      "notes": [
+        "交叉挂脖易被拦截,制作时改普通挂脖/方领",
+        "人物为指定参考图一致性,水泥墙背景"
+      ]
+    },
+    {
+      "id": "WARD-071",
+      "name": "黑露肩针织红格裙",
+      "file": "assets/wardrobe/WARD-071-黑露肩针织红格裙.webp",
+      "original_file": "50套选择图编号2",
+      "category": "街头甜酷",
+      "bgm": {
+        "genre": "女团卡点",
+        "bpm": 128,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W02 深灰竖缝",
+      "dance_focus": "前2秒四连击+约5秒回眸",
+      "notes": [
+        "与已发第2条同款,轮换靠后",
+        "人物为指定参考图一致性,水泥墙背景"
+      ]
+    },
+    {
+      "id": "WARD-072",
+      "name": "黑短上衣牛仔短裤",
+      "file": "assets/wardrobe/WARD-072-黑短上衣牛仔短裤.webp",
+      "original_file": "50套选择图编号3",
+      "category": "街头甜酷",
+      "bgm": {
+        "genre": "女团卡点",
+        "bpm": 126,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W03 冷灰模板孔",
+      "dance_focus": "前2秒四连击+约5秒回眸",
+      "notes": [
+        "人物为指定参考图一致性,水泥墙背景"
+      ]
+    },
+    {
+      "id": "WARD-073",
+      "name": "粉白啦啦队套装",
+      "file": "assets/wardrobe/WARD-073-粉白啦啦队套装.webp",
+      "original_file": "50套选择图编号4",
+      "category": "学院女团",
+      "bgm": {
+        "genre": "女团卡点",
+        "bpm": 124,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W04 暖浅灰斜阳",
+      "dance_focus": "前2秒四连击+约5秒回眸",
+      "notes": [
+        "配What is Love",
+        "人物为指定参考图一致性,水泥墙背景"
+      ]
+    },
+    {
+      "id": "WARD-074",
+      "name": "银色亮片吊带裙",
+      "file": "assets/wardrobe/WARD-074-银色亮片吊带裙.webp",
+      "original_file": "50套选择图编号5",
+      "category": "轻礼服",
+      "bgm": {
+        "genre": "女团卡点",
+        "bpm": 124,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W05 浅灰斑驳",
+      "dance_focus": "前2秒四连击+约5秒回眸",
+      "notes": [
+        "人物为指定参考图一致性,水泥墙背景"
+      ]
+    },
+    {
+      "id": "WARD-075",
+      "name": "酒红针织吊带包臀裙",
+      "file": "assets/wardrobe/WARD-075-酒红针织吊带包臀裙.webp",
+      "original_file": "50套选择图编号6",
+      "category": "针织包臀",
+      "bgm": {
+        "genre": "女团卡点",
+        "bpm": 127,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W06 深灰做旧",
+      "dance_focus": "前2秒四连击+约5秒回眸",
+      "notes": [
+        "配果妈摇,前2秒冲击优先",
+        "人物为指定参考图一致性,水泥墙背景"
+      ]
+    },
+    {
+      "id": "WARD-076",
+      "name": "薰衣草紫针织白A字裙",
+      "file": "assets/wardrobe/WARD-076-薰衣草紫针织白A字裙.webp",
+      "original_file": "50套选择图编号8",
+      "category": "针织包臀",
+      "bgm": {
+        "genre": "流行舞蹈",
+        "bpm": 124,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W01 浅灰横缝",
+      "dance_focus": "前2秒四连击+约5秒回眸",
+      "notes": [
+        "人物为指定参考图一致性,水泥墙背景"
+      ]
+    },
+    {
+      "id": "WARD-077",
+      "name": "正红单肩包臀裙",
+      "file": "assets/wardrobe/WARD-077-正红单肩包臀裙.webp",
+      "original_file": "50套选择图编号11",
+      "category": "针织包臀",
+      "bgm": {
+        "genre": "女团卡点",
+        "bpm": 126,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W02 深灰竖缝",
+      "dance_focus": "前2秒四连击+约5秒回眸",
+      "notes": [
+        "人物为指定参考图一致性,水泥墙背景"
+      ]
+    },
+    {
+      "id": "WARD-078",
+      "name": "机车皮衣红格长靴",
+      "file": "assets/wardrobe/WARD-078-机车皮衣红格长靴.webp",
+      "original_file": "50套选择图编号12",
+      "category": "街头甜酷",
+      "bgm": {
+        "genre": "女团卡点",
+        "bpm": 124,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W03 冷灰模板孔",
+      "dance_focus": "前2秒四连击+约5秒回眸",
+      "notes": [
+        "配依旧酷酷",
+        "人物为指定参考图一致性,水泥墙背景"
+      ]
+    },
+    {
+      "id": "WARD-079",
+      "name": "奶白一字肩灰百褶裙",
+      "file": "assets/wardrobe/WARD-079-奶白一字肩灰百褶裙.webp",
+      "original_file": "50套选择图编号13",
+      "category": "学院女团",
+      "bgm": {
+        "genre": "流行舞蹈",
+        "bpm": 122,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W04 暖浅灰斜阳",
+      "dance_focus": "前2秒四连击+约5秒回眸",
+      "notes": [
+        "人物为指定参考图一致性,水泥墙背景"
+      ]
+    },
+    {
+      "id": "WARD-080",
+      "name": "白金短旗袍",
+      "file": "assets/wardrobe/WARD-080-白金短旗袍.webp",
+      "original_file": "50套选择图编号14",
+      "category": "国风旗袍",
+      "bgm": {
+        "genre": "古典国风",
+        "bpm": 122,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W05 浅灰斑驳",
+      "dance_focus": "前2秒四连击+约5秒回眸",
+      "notes": [
+        "定妆配低跟舞蹈鞋",
+        "人物为指定参考图一致性,水泥墙背景"
+      ]
+    },
+    {
+      "id": "WARD-081",
+      "name": "红金刺绣短旗袍",
+      "file": "assets/wardrobe/WARD-081-红金刺绣短旗袍.webp",
+      "original_file": "50套选择图编号15",
+      "category": "国风旗袍",
+      "bgm": {
+        "genre": "古典国风",
+        "bpm": 122,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W06 深灰做旧",
+      "dance_focus": "前2秒四连击+约5秒回眸",
+      "notes": [
+        "配多情种",
+        "人物为指定参考图一致性,水泥墙背景"
+      ]
+    },
+    {
+      "id": "WARD-082",
+      "name": "翡翠绿短旗袍",
+      "file": "assets/wardrobe/WARD-082-翡翠绿短旗袍.webp",
+      "original_file": "50套选择图编号16",
+      "category": "国风旗袍",
+      "bgm": {
+        "genre": "古典国风",
+        "bpm": 122,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W01 浅灰横缝",
+      "dance_focus": "前2秒四连击+约5秒回眸",
+      "notes": [
+        "与已发第3条同款,轮换靠后",
+        "人物为指定参考图一致性,水泥墙背景"
+      ]
+    },
+    {
+      "id": "WARD-083",
+      "name": "黑金刺绣短旗袍",
+      "file": "assets/wardrobe/WARD-083-黑金刺绣短旗袍.webp",
+      "original_file": "50套选择图编号17",
+      "category": "国风旗袍",
+      "bgm": {
+        "genre": "古典国风",
+        "bpm": 122,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W02 深灰竖缝",
+      "dance_focus": "前2秒四连击+约5秒回眸",
+      "notes": [
+        "配武家坡",
+        "人物为指定参考图一致性,水泥墙背景"
+      ]
+    },
+    {
+      "id": "WARD-084",
+      "name": "粉白国风短裙套装",
+      "file": "assets/wardrobe/WARD-084-粉白国风短裙套装.webp",
+      "original_file": "50套选择图编号18",
+      "category": "国风旗袍",
+      "bgm": {
+        "genre": "古典国风",
+        "bpm": 120,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W03 冷灰模板孔",
+      "dance_focus": "前2秒四连击+约5秒回眸",
+      "notes": [
+        "人物为指定参考图一致性,水泥墙背景"
+      ]
+    },
+    {
+      "id": "WARD-085",
+      "name": "浅蓝国风纱裙",
+      "file": "assets/wardrobe/WARD-085-浅蓝国风纱裙.webp",
+      "original_file": "50套选择图编号19",
+      "category": "轻礼服",
+      "bgm": {
+        "genre": "古典国风",
+        "bpm": 118,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W04 暖浅灰斜阳",
+      "dance_focus": "前2秒四连击+约5秒回眸",
+      "notes": [
+        "长裙遮脚,制作时改短款/开衩",
+        "人物为指定参考图一致性,水泥墙背景"
+      ]
+    },
+    {
+      "id": "WARD-086",
+      "name": "紫色国风吊带纱裙",
+      "file": "assets/wardrobe/WARD-086-紫色国风吊带纱裙.webp",
+      "original_file": "50套选择图编号20",
+      "category": "轻礼服",
+      "bgm": {
+        "genre": "古典国风",
+        "bpm": 118,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W05 浅灰斑驳",
+      "dance_focus": "前2秒四连击+约5秒回眸",
+      "notes": [
+        "长裙遮脚,制作时改短款/开衩",
+        "人物为指定参考图一致性,水泥墙背景"
+      ]
+    },
+    {
+      "id": "WARD-087",
+      "name": "墨绿单肩包臀裙",
+      "file": "assets/wardrobe/WARD-087-墨绿单肩包臀裙.webp",
+      "original_file": "50套选择图编号21",
+      "category": "针织包臀",
+      "bgm": {
+        "genre": "古典国风",
+        "bpm": 120,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W06 深灰做旧",
+      "dance_focus": "前2秒四连击+约5秒回眸",
+      "notes": [
+        "人物为指定参考图一致性,水泥墙背景"
+      ]
+    },
+    {
+      "id": "WARD-088",
+      "name": "香槟蕾丝旗袍裙",
+      "file": "assets/wardrobe/WARD-088-香槟蕾丝旗袍裙.webp",
+      "original_file": "50套选择图编号22",
+      "category": "国风旗袍",
+      "bgm": {
+        "genre": "古典国风",
+        "bpm": 120,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W01 浅灰横缝",
+      "dance_focus": "前2秒四连击+约5秒回眸",
+      "notes": [
+        "人物为指定参考图一致性,水泥墙背景"
+      ]
+    },
+    {
+      "id": "WARD-089",
+      "name": "白色改良短旗袍",
+      "file": "assets/wardrobe/WARD-089-白色改良短旗袍.webp",
+      "original_file": "50套选择图编号23",
+      "category": "国风旗袍",
+      "bgm": {
+        "genre": "古典国风",
+        "bpm": 122,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W02 深灰竖缝",
+      "dance_focus": "前2秒四连击+约5秒回眸",
+      "notes": [
+        "人物为指定参考图一致性,水泥墙背景"
+      ]
+    },
+    {
+      "id": "WARD-090",
+      "name": "酒红丝绒旗袍裙",
+      "file": "assets/wardrobe/WARD-090-酒红丝绒旗袍裙.webp",
+      "original_file": "50套选择图编号25",
+      "category": "国风旗袍",
+      "bgm": {
+        "genre": "古典国风",
+        "bpm": 120,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W03 冷灰模板孔",
+      "dance_focus": "前2秒四连击+约5秒回眸",
+      "notes": [
+        "人物为指定参考图一致性,水泥墙背景"
+      ]
+    },
+    {
+      "id": "WARD-091",
+      "name": "奶白国风针织裙",
+      "file": "assets/wardrobe/WARD-091-奶白国风针织裙.webp",
+      "original_file": "50套选择图编号26",
+      "category": "国风旗袍",
+      "bgm": {
+        "genre": "古典国风",
+        "bpm": 120,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W04 暖浅灰斜阳",
+      "dance_focus": "前2秒四连击+约5秒回眸",
+      "notes": [
+        "人物为指定参考图一致性,水泥墙背景"
+      ]
+    },
+    {
+      "id": "WARD-092",
+      "name": "黑白女仆装",
+      "file": "assets/wardrobe/WARD-092-黑白女仆装.webp",
+      "original_file": "50套选择图编号27",
+      "category": "女仆甜酷",
+      "bgm": {
+        "genre": "宅舞甜萌",
+        "bpm": 128,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W05 浅灰斑驳",
+      "dance_focus": "前2秒四连击+约5秒回眸",
+      "notes": [
+        "配要抱抱",
+        "人物为指定参考图一致性,水泥墙背景"
+      ]
+    },
+    {
+      "id": "WARD-093",
+      "name": "粉白女仆装",
+      "file": "assets/wardrobe/WARD-093-粉白女仆装.webp",
+      "original_file": "50套选择图编号28",
+      "category": "女仆甜酷",
+      "bgm": {
+        "genre": "宅舞甜萌",
+        "bpm": 128,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W06 深灰做旧",
+      "dance_focus": "前2秒四连击+约5秒回眸",
+      "notes": [
+        "人物为指定参考图一致性,水泥墙背景"
+      ]
+    },
+    {
+      "id": "WARD-094",
+      "name": "粉色大蝴蝶结蓬裙",
+      "file": "assets/wardrobe/WARD-094-粉色大蝴蝶结蓬裙.webp",
+      "original_file": "50套选择图编号29",
+      "category": "甜美蓬蓬",
+      "bgm": {
+        "genre": "宅舞甜萌",
+        "bpm": 126,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W01 浅灰横缝",
+      "dance_focus": "前2秒四连击+约5秒回眸",
+      "notes": [
+        "配超级棒棒糖",
+        "人物为指定参考图一致性,水泥墙背景"
+      ]
+    },
+    {
+      "id": "WARD-095",
+      "name": "白色蕾丝初恋裙",
+      "file": "assets/wardrobe/WARD-095-白色蕾丝初恋裙.webp",
+      "original_file": "50套选择图编号30",
+      "category": "甜美蓬蓬",
+      "bgm": {
+        "genre": "宅舞甜萌",
+        "bpm": 124,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W02 深灰竖缝",
+      "dance_focus": "前2秒四连击+约5秒回眸",
+      "notes": [
+        "人物为指定参考图一致性,水泥墙背景"
+      ]
+    },
+    {
+      "id": "WARD-096",
+      "name": "粉色碎花蛋糕裙",
+      "file": "assets/wardrobe/WARD-096-粉色碎花蛋糕裙.webp",
+      "original_file": "50套选择图编号31",
+      "category": "甜美蓬蓬",
+      "bgm": {
+        "genre": "宅舞甜萌",
+        "bpm": 126,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W03 冷灰模板孔",
+      "dance_focus": "前2秒四连击+约5秒回眸",
+      "notes": [
+        "人物为指定参考图一致性,水泥墙背景"
+      ]
+    },
+    {
+      "id": "WARD-097",
+      "name": "浅蓝芭蕾蓬蓬裙",
+      "file": "assets/wardrobe/WARD-097-浅蓝芭蕾蓬蓬裙.webp",
+      "original_file": "50套选择图编号32",
+      "category": "甜美蓬蓬",
+      "bgm": {
+        "genre": "宅舞甜萌",
+        "bpm": 122,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W04 暖浅灰斜阳",
+      "dance_focus": "前2秒四连击+约5秒回眸",
+      "notes": [
+        "人物为指定参考图一致性,水泥墙背景"
+      ]
+    },
+    {
+      "id": "WARD-098",
+      "name": "紫色碎花蛋糕裙",
+      "file": "assets/wardrobe/WARD-098-紫色碎花蛋糕裙.webp",
+      "original_file": "50套选择图编号33",
+      "category": "甜美蓬蓬",
+      "bgm": {
+        "genre": "宅舞甜萌",
+        "bpm": 124,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W05 浅灰斑驳",
+      "dance_focus": "前2秒四连击+约5秒回眸",
+      "notes": [
+        "人物为指定参考图一致性,水泥墙背景"
+      ]
+    },
+    {
+      "id": "WARD-099",
+      "name": "奶油吊带荷叶裙",
+      "file": "assets/wardrobe/WARD-099-奶油吊带荷叶裙.webp",
+      "original_file": "50套选择图编号34",
+      "category": "甜美蓬蓬",
+      "bgm": {
+        "genre": "宅舞甜萌",
+        "bpm": 122,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W06 深灰做旧",
+      "dance_focus": "前2秒四连击+约5秒回眸",
+      "notes": [
+        "人物为指定参考图一致性,水泥墙背景"
+      ]
+    },
+    {
+      "id": "WARD-100",
+      "name": "白色荷叶边套装",
+      "file": "assets/wardrobe/WARD-100-白色荷叶边套装.webp",
+      "original_file": "50套选择图编号35",
+      "category": "甜美蓬蓬",
+      "bgm": {
+        "genre": "宅舞甜萌",
+        "bpm": 124,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W01 浅灰横缝",
+      "dance_focus": "前2秒四连击+约5秒回眸",
+      "notes": [
+        "人物为指定参考图一致性,水泥墙背景"
+      ]
+    },
+    {
+      "id": "WARD-101",
+      "name": "粉色碎花荷叶裙",
+      "file": "assets/wardrobe/WARD-101-粉色碎花荷叶裙.webp",
+      "original_file": "50套选择图编号36",
+      "category": "甜美蓬蓬",
+      "bgm": {
+        "genre": "宅舞甜萌",
+        "bpm": 124,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W02 深灰竖缝",
+      "dance_focus": "前2秒四连击+约5秒回眸",
+      "notes": [
+        "人物为指定参考图一致性,水泥墙背景"
+      ]
+    },
+    {
+      "id": "WARD-102",
+      "name": "JK短衬衫格纹裙",
+      "file": "assets/wardrobe/WARD-102-JK短衬衫格纹裙.webp",
+      "original_file": "50套选择图编号37",
+      "category": "学院女团",
+      "bgm": {
+        "genre": "宅舞甜萌",
+        "bpm": 124,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W03 冷灰模板孔",
+      "dance_focus": "前2秒四连击+约5秒回眸",
+      "notes": [
+        "人物为指定参考图一致性,水泥墙背景"
+      ]
+    },
+    {
+      "id": "WARD-103",
+      "name": "奶白方领针织包臀裙",
+      "file": "assets/wardrobe/WARD-103-奶白方领针织包臀裙.webp",
+      "original_file": "50套选择图编号38",
+      "category": "针织包臀",
+      "bgm": {
+        "genre": "流行舞蹈",
+        "bpm": 122,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W04 暖浅灰斜阳",
+      "dance_focus": "前2秒四连击+约5秒回眸",
+      "notes": [
+        "人物为指定参考图一致性,水泥墙背景"
+      ]
+    },
+    {
+      "id": "WARD-104",
+      "name": "柠檬黄吊带牛仔短裤",
+      "file": "assets/wardrobe/WARD-104-柠檬黄吊带牛仔短裤.webp",
+      "original_file": "50套选择图编号45",
+      "category": "街头甜酷",
+      "bgm": {
+        "genre": "流行舞蹈",
+        "bpm": 126,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W05 浅灰斑驳",
+      "dance_focus": "前2秒四连击+约5秒回眸",
+      "notes": [
+        "与已发第4条同款,轮换靠后",
+        "人物为指定参考图一致性,水泥墙背景"
+      ]
+    },
+    {
+      "id": "WARD-105",
+      "name": "黑色抹胸包臀裙",
+      "file": "assets/wardrobe/WARD-105-黑色抹胸包臀裙.webp",
+      "original_file": "50套选择图编号46",
+      "category": "针织包臀",
+      "bgm": {
+        "genre": "流行舞蹈",
+        "bpm": 124,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W06 深灰做旧",
+      "dance_focus": "前2秒四连击+约5秒回眸",
+      "notes": [
+        "人物为指定参考图一致性,水泥墙背景"
+      ]
+    },
+    {
+      "id": "WARD-106",
+      "name": "紫色吊带包臀裙",
+      "file": "assets/wardrobe/WARD-106-紫色吊带包臀裙.webp",
+      "original_file": "50套选择图编号47",
+      "category": "针织包臀",
+      "bgm": {
+        "genre": "流行舞蹈",
+        "bpm": 124,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W01 浅灰横缝",
+      "dance_focus": "前2秒四连击+约5秒回眸",
+      "notes": [
+        "人物为指定参考图一致性,水泥墙背景"
+      ]
+    },
+    {
+      "id": "WARD-107",
+      "name": "卡其荡领包臀裙",
+      "file": "assets/wardrobe/WARD-107-卡其荡领包臀裙.webp",
+      "original_file": "50套选择图编号48",
+      "category": "针织包臀",
+      "bgm": {
+        "genre": "流行舞蹈",
+        "bpm": 122,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W02 深灰竖缝",
+      "dance_focus": "前2秒四连击+约5秒回眸",
+      "notes": [
+        "人物为指定参考图一致性,水泥墙背景"
+      ]
+    },
+    {
+      "id": "WARD-108",
+      "name": "灰色街头卫衣套装",
+      "file": "assets/wardrobe/WARD-108-灰色街头卫衣套装.webp",
+      "original_file": "50套选择图编号49",
+      "category": "街头甜酷",
+      "bgm": {
+        "genre": "流行舞蹈",
+        "bpm": 124,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W03 冷灰模板孔",
+      "dance_focus": "前2秒四连击+约5秒回眸",
+      "notes": [
+        "宽松遮腰线,适合街舞律动",
+        "人物为指定参考图一致性,水泥墙背景"
+      ]
+    },
+    {
+      "id": "WARD-109",
+      "name": "圣诞红丝绒蓬裙",
+      "file": "assets/wardrobe/WARD-109-圣诞红丝绒蓬裙.webp",
+      "original_file": "50套选择图编号50",
+      "category": "节日",
+      "bgm": {
+        "genre": "流行舞蹈",
+        "bpm": 124,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W04 暖浅灰斜阳",
+      "dance_focus": "前2秒四连击+约5秒回眸",
+      "notes": [
+        "配提前过节,圣诞优先;错过改跨年红",
+        "人物为指定参考图一致性,水泥墙背景"
+      ]
+    }
+  ]
+}

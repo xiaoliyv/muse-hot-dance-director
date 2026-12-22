@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Muse · 抖音卡点舞 20 选</title>
+<style>
+:root{--bg:#f6f4ef;--ink:#212229;--sub:#68696e;--line:#dfded7;--hot:#ad3045;--lime:#c9ef84;--pink:#ff8d98}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 -apple-system,BlinkMacSystemFont,"Microsoft YaHei",sans-serif}
+main{margin:auto;width:min(1280px,94%);padding:20px 0 36px}
+header,.row,.tools,.meta,.heading{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header,.heading{justify-content:space-between}header{padding-bottom:17px;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:12px}.logo{letter-spacing:-2px;font-weight:1000;font-size:30px;line-height:1;font-style:italic}.mark{color:var(--hot)}
+h1,h2,p{margin:0}h1{font-size:17px}h2{font-size:clamp(23px,3vw,34px);line-height:1.23;letter-spacing:-.8px}
+button,input,select,textarea{font:inherit;color:inherit}button,.file,select{cursor:pointer}button,.file,select,input[type=number],input[type=text]{padding:9px 13px;border:1px solid var(--line);border-radius:9px;background:#fff}
+button:disabled,input:disabled{opacity:.5;cursor:default}
+button:hover:not(:disabled),.file:hover{border-color:var(--hot)}:focus-visible{outline:3px solid #8188da;outline-offset:2px}
+button,.file{font-weight:600;line-height:1.45}input[type=range]{accent-color:#6b9e3f;min-width:80px;flex:1}input[type=checkbox]{accent-color:var(--hot)}
+input[type=number]{width:91px;font-variant-numeric:tabular-nums}input[type=text],textarea{width:100%}
+small,.muted,.meta{font-size:13px;color:var(--sub)}.tag{border-radius:6px;background:#f1f0eb;padding:3px 8px;font-size:13px}
+.panel{padding:20px;background:white;border:1px solid var(--line);border-radius:17px}
+.dark{background:#202129;color:#fff;margin:18px 0;border:0}.dark button,.dark input[type=number]{background:#33343d;border:1px solid #51535f;color:white}
+.dark small,.dark .muted{color:#c6c6cf}.dark button:hover:not(:disabled){border-color:var(--lime)}
+.dark .file,.dark button.primary{background:var(--lime);color:#192215;border-color:transparent}.dark .file{display:inline-block}
+.dark .heading{margin-bottom:10px}.dark h2{font-size:19px;letter-spacing:0}
+#track{max-width:100%;overflow-wrap:anywhere;color:var(--lime)}.row{margin-top:10px}
+#strip{width:100%;height:96px;display:block;border-radius:9px;margin:9px 0 4px;cursor:crosshair;background:#2e3039}
+.time{font-variant-numeric:tabular-nums;letter-spacing:.3px}#now{color:var(--lime);min-width:66px}
+#live{font-size:16px;line-height:1.6;font-weight:500;min-height:48px}
+#live strong{color:var(--lime);margin-right:10px}
+#status{color:#fad9a1;font-size:13px}#snippet{flex:1;min-width:128px}
+.grid{display:grid;grid-template-columns:minmax(260px,310px) minmax(0,1fr);gap:16px;align-items:start}
+.filters{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px}.filters select{min-width:0;width:100%;padding:8px;font-size:14px}.full{grid-column:1/-1}
+#choices{display:flex;flex-direction:column;gap:5px;max-height:685px;overflow:auto;padding-right:4px}
+.choice{text-align:left;padding:12px;border:1px solid transparent;background:var(--bg)}.choice span{font-weight:400;display:block;font-size:12px;margin-top:5px;color:var(--sub)}
+.choice[aria-pressed=true]{background:#24262d;color:white}.choice[aria-pressed=true] span{color:var(--lime)}
+.choice em{font-style:normal;font-weight:400;margin-right:8px;font-size:12px}
+.tools{margin-top:12px}#info{margin:12px 0}#advice{margin:8px 0;color:#634c3e;font-size:14px}
+.accent{background:var(--hot);border-color:var(--hot);color:white}
+.beatline{display:grid;grid-template-columns:106px 58px 1fr;align-items:baseline;gap:8px;border-top:1px solid var(--line);padding:12px 10px;font-size:15px}
+.beatline time{font-size:13px;font-variant-numeric:tabular-nums;color:var(--sub)}
+.beatline.key{background:#feedef;color:#972637}.beatline.active{background:#e6f5cc;box-shadow:inset 4px 0 #71993d;color:#23341a}
+.quote{padding:14px 16px;background:#f6f4ef;border-radius:9px;margin:12px 0}.quote b{color:var(--hot);margin-right:10px}
+label{font-size:14px}.tall{display:block;margin:14px 0 5px}
+textarea{display:block;padding:12px;border:1px solid var(--line);border-radius:9px;line-height:1.6;resize:vertical;background:#fcfcfa}
+summary{cursor:pointer;font-weight:600;padding:9px 0}footer{padding:18px 0 0}
+#notice{color:#5f6425;font-size:14px}.guidance{margin-top:12px;font-size:14px}
+@media(max-width:830px){main{width:95%}.grid{grid-template-columns:1fr}.panel{padding:14px}.filters{grid-template-columns:1fr 1fr}.choice{min-width:175px}#choices{flex-direction:row;max-height:none;padding-bottom:5px}.beatline{grid-template-columns:106px 1fr;gap:2px 8px}.beatline p{grid-column:1/-1}.dark{margin:12px 0}.row{gap:8px}.tools{gap:6px}button,.file,input[type=number]{padding:8px 10px}#live{min-height:74px}#strip{height:80px}#snippet{flex-basis:65%}}
+#counts:not([hidden]){display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-top:10px}
+#counts div{background:#33353e;min-width:0;padding:9px 11px;border-radius:9px;color:#f7f6f4}
+#counts b{font-size:16px;display:block;color:#ffd2d7}
+#counts time{font-size:12px;font-variant-numeric:tabular-nums}
+#counts .on,#counts .on b{background:var(--lime);color:#171d11}
+#counts .on{box-shadow:inset 0 0 0 2px #b6f857}
+#trackTip{padding:12px 14px;background:#f6f4ef;border-left:3px solid var(--hot);margin:12px 0;font-size:14px}
+#trackTip strong{display:block;margin-bottom:2px}
+#trackTip small{display:block;margin-top:4px}
+#quick{margin:0 0 12px;display:flex;gap:7px;flex-wrap:wrap}
+#quick button{font-size:14px;flex:1;padding:8px 5px;white-space:nowrap}
+#quick button[aria-pressed=true]{color:white;background:var(--hot)}
+@media(max-width:520px){#counts div{padding:7px 4px;text-align:center}#counts time{font-size:11px}#counts b{font-size:14px}}
+#quick{display:grid;grid-template-columns:1fr 1fr}
+#trending{grid-column:1/-1}
+#trendFilters:not([hidden]){display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:9px}
+#trendFilters select{font-size:14px;min-width:0;padding:8px}
+#edition{font-size:12px;color:var(--sub);margin:3px 0 10px}
+.chartText{margin:6px 0;color:#6b3241;font-size:13px}
+.chartTools{display:flex;align-items:center;flex-wrap:wrap;gap:9px;margin:6px 0}
+.chartTools a,.chartTools button{font-size:13px;font-weight:600;color:#912237}
+.chartTools button{padding:6px 10px}
+.chartTools .confirm{color:#31540c}
+.choice span:first-of-type{font-size:13px}
+.choice span:last-of-type{line-height:1.4}
+@media(max-width:830px){#quick{grid-template-columns:1.35fr 1.15fr 1fr}#trending{grid-column:auto}#quick button{white-space:normal;font-size:13px}}
+</style></head>
+<body><main>
+<header><div class="brand"><span class="logo">MUSE<span class="mark">.</span></span><h1>抖音编舞台</h1></div><small>v1.4 &nbsp; / &nbsp; 抖音卡点新选 20 套 &nbsp; / &nbsp; 共 58 套 &nbsp; / &nbsp; 10 秒竖屏</small></header>
+<section class="panel dark" aria-label="BGM 卡点">
+<div class="heading"><h2>01　选一段音乐，找到主拍</h2><div class="row" style="margin:0">
+<input type="file" id="audio" accept="audio/*,video/mp4,.m4a,.mp3,.wav" hidden>
+<button class="primary" id="pick">导入 BGM</button><button id="reset" hidden>移除音乐</button></div></div>
+<div class="row" style="margin:0 0 10px"><small>试用伴奏</small>
+<button id="slow">96 · 暮色律动</button><button id="pop">120 · 霓虹切拍</button><button id="fast">144 · 追光脚步</button></div>
+<div id="track">未导入音乐 · 可先选舞，用节拍器排练。</div>
+<div class="row" id="trim" style="display:none"><label for="start">截取起点（秒）</label>
+<input type="number" id="start" min="0" step="0.01" value="0"><input type="range" id="snippet" aria-label="移动 10 秒片段" min="0" step=".01" value="0">
+<button id="analyse">重新估拍</button><button id="wav">保存 10 秒音频</button></div>
+<canvas id="strip" role="img" aria-label="10 秒波形与节拍网格，可点击中间 4 至 6 秒设置主拍"></canvas>
+<div class="heading muted"><span>竖线为拍点 · 粉色为主拍 · 点击波形 4–6 秒处校准</span><span id="at" class="time"></span></div>
+<div class="row"><label>BPM <input type="number" id="bpm" min="80" max="160" step=".1" value="120"></label>
+<button id="tap">跟拍点按</button>
+<label>主拍（秒） <input type="number" id="hit" min="4" max="6" step=".001" value="5"></label>
+<button id="back" aria-label="主拍提前 20 毫秒">−20 ms</button><button id="forward" aria-label="主拍延后 20 毫秒">+20 ms</button>
+<label><input type="checkbox" id="clicks" checked> 叠加节拍器</label></div>
+<div class="row"><button class="primary" id="play">▶ 试听 10 秒</button><button id="focus">试听主拍前后</button><span class="time" id="now">0.000 s</span><span id="status" role="status"></span></div>
+<div id="live" class="row"></div>
+<div id="counts" hidden aria-label="重拍分解"></div>
+</section>
+<div class="grid">
+<aside class="panel"><div class="heading" style="margin-bottom:12px"><b>02　挑一支舞</b><small id="count"></small></div>
+<div id="quick"><button id="trending">抖音卡点 · 20</button><button id="kpop">韩风胯舞 · 8</button><button id="everything">全部 · 58</button></div>
+<div id="trendFilters"><select id="focusType" aria-label="动作类型"><option value="">全部动作</option><option>强拍肩胯</option><option>脚步切换</option><option>甜辣手势</option><option>节日卡点</option></select>
+<select id="rankBy" aria-label="排序"><option value="">编舞编号</option><option value="recent">最近在榜</option><option value="rank">最高名次</option></select></div>
+<p id="edition">抖音综合挑战榜 · 2026 年 12 月 19–22 日快照。编号按编舞顺序排列，名次属于话题。</p>
+<div class="filters"><select id="style" aria-label="舞蹈风格"><option value="">全部风格</option></select>
+<select id="space" aria-label="脚步空间"><option value="">全部脚步</option></select>
+<select id="level" aria-label="难度"><option value="">全部难度</option></select><button id="clear">清空筛选</button>
+<input class="full" type="text" id="search" placeholder="搜索原话题、舞名、编号或动作" aria-label="搜索动作"></div>
+<div id="choices"></div>
+<div class="tools"><button id="next">换下一套</button><button id="tempo">用推荐速度</button></div>
+<p class="muted guidance">鞋底接近下沿时选「固定」。有侧边余量再选「侧步」。导入音乐后切换舞蹈会保留你的节拍。</p>
+</aside>
+<section class="panel">
+<div class="heading"><h2 id="title"></h2><label><input id="loop" type="checkbox"> 首尾衔接</label></div>
+<div id="info" class="meta"></div>
+<div id="trackTip" hidden></div>
+<div id="timeline"></div><p id="advice"></p>
+<div class="quote"><b>抖音配文</b><span id="caption"></span></div>
+<label for="anchors" class="tall"><b>参考图可见特征</b>　<small>选填，不补写看不到的细节</small></label>
+<input type="text" id="anchors" placeholder="例如黑色棒球帽、银灰长发、浅灰水泥墙" maxlength="300">
+<div class="tools"><button class="accent" id="copy">复制完整提示词</button><button id="textfile">下载提示词</button>
+<button id="sheet">下载节拍单 JSON</button><button id="copyLine">复制配文</button></div>
+<div id="notice" role="status"></div>
+<details id="details"><summary>查看完整提示词</summary><textarea aria-label="完整提示词" id="prompt" rows="14" readonly></textarea></details>
+</section></div>
+<footer><details><summary>音乐对齐与发布前检查</summary>
+<p>抖音卡点、韩风胯舞专辑为成年舞者原创。榜单为固定日期的第三方记录，未收录商业音频。请按话题查找对应版本，自行导入音乐校拍。主拍分四个半拍，按 1、和、2、和练习。勾选节拍器可听到半拍提示。</p>
+<p>选至少 10 秒的本地音频，移动截取起点，选择节奏稳定的片段。若自动估拍出现倍速或半速，手动输入 80–160 BPM，或跟着鼓声连续点按至少四次。试听时点按还会按最后一次落点校准主拍。再点选波形上的鼓点，用 ±20 ms 微调。若浏览器无法解码，请先转成 WAV 或 MP3。</p>
+<p>点击保存音频得到原片段的 10 秒 WAV，不含节拍器。生成视频后，在剪辑工具里将这段音乐起点与首帧对齐，重点检查主拍附近的动作。服饰、手部、头脚和首尾衔接需看成片确认。使用自己有权发布的音乐。所有处理均在本机进行。</p>
+</details><small>推荐速度是编排建议。自动估拍使用等速节拍网格，遇到变速、弱鼓或长停顿时请试听校对。</small></footer>
+<noscript>请在启用 JavaScript 的浏览器中打开本地文件，或查看压缩包里的编舞手册。</noscript>
+</main>
+<script id="data" type="application/json">@@DATA@@</script>
+<script>@@MUSIC@@</script>
+<script>@@ENGINE@@</script>
+<script>@@STUDIO@@</script>
+</body></html>
