@@ -1,7 +1,5 @@
 # Muse 热舞短片导演 · v3.3.1
 
-> **开源版说明**：本仓库含全部规则、配置、服装库图与人物参考图；BGM 等待自备合集上传，见 `assets/bgm/README.md`。
-
 将项目文件夹完整解压。入口为 [SKILL.md](SKILL.md)，默认只交付一条带音乐的短片。看图、定妆和视频生成由宿主模型完成，本项目提供指令、编舞、音频处理和验收工具。无需在本项目配置模型密钥。
 
 ## 直接给 Muse 的一句话
@@ -23,14 +21,14 @@
 
 - 新版从原图提取人物与穿搭，自动使用目标水泥墙和动态首帧。显式设置 `mode` 为 `classic` 可沿用原背景和旧版流程。
 - 定格模式从 9.2 秒开始收住，保留完整 0.8 秒。默认及节拍单验收合并固定时刻与动态拍点。音频目标为 −14 ±1 LUFS，真峰值≤−1 dBTP，最后 0.3 秒淡出。
-- [自动执行与连载台账](references/auto.md) · [服装目录](references/wardrobe-library.md) · [20 套动作](references/picker.md) · [偏差代码](references/acceptance.md) · [更新记录](CHANGELOG.md)
+- [自动执行与连载台账](references/auto.md) · [服装目录](references/wardrobe-library.md) · [58 套动作](references/picker.md) · [偏差代码](references/acceptance.md) · [更新记录](CHANGELOG.md)
 - [手动编舞台](Muse-Dance-Studio-v1.4.html) 是经典模式，可离线使用。使用水泥墙方案时先准备合格的定妆图 F，再把 F 作为手动编舞台的参考图。离线页面只生成提示词和节拍单，不调用视频模型。
 
 ## 完整版的示例与手动工具
 
 [单图与经典流程](references/legacy.md) · [脚本与选舞规则](references/auto.md)
 
-**[打开抖音编舞台](Muse-Dance-Studio-v1.4.html)**　·　[20 套动作速查](references/dance-index.md)　·　[音乐对齐说明](references/music.md)　·　[技能入口](SKILL.md)
+**[打开抖音编舞台](Muse-Dance-Studio-v1.4.html)**　·　[58 套动作速查](references/dance-index.md)　·　[音乐对齐说明](references/music.md)　·　[技能入口](SKILL.md)
 
 ## 手动编排 · 抖音卡点舞 20 选
 
@@ -50,7 +48,7 @@ python3 scripts/extract_frames.py "我的成片.mp4" review-douyin --plan exampl
 
 ## 韩风胯舞专辑
 
-点「韩风胯舞」查看 D31–D38。选择「全部」可回到完整的 20 套动作。每套韩风编舞都为成年舞者设计，包含半拍分解和建议配乐。曲名是选曲线索，艺术家仅用于标明歌曲，文件内不包含商业录音或原版编舞。
+点「韩风胯舞」查看 D31–D38。选择「全部」可回到完整的 58 套动作。每套韩风编舞都为成年舞者设计，包含半拍分解和建议配乐。曲名是选曲线索，艺术家仅用于标明歌曲，文件内不包含商业录音或原版编舞。
 
 [查看八套完整提示词和 JSON 节拍单](examples/kpop/README.md)　·　[节拍说明](references/music.md)
 
@@ -91,7 +89,7 @@ python3 scripts/extract_frames.py "我的成片.mp4" review-kpop --plan examples
 
 > 参考这张图和我上传的 BGM，按节拍给我 3 套适合抖音的 10 秒编舞。第一套走甜酷女团，第二套试国风身韵，第三套用机械停顿。主拍不同，尽量原地，结尾接回首帧。
 
-使用 [20 套动作数据](references/dances.json) 时，整套替换经典时间轴。未导入音乐时所用的速度为推荐值。遇到变速、无鼓点或倍速判断错误，请手动调整。转身、卡点和身份稳定性需看生成结果评估。
+使用 [58 套动作数据](references/dances.json) 时，整套替换经典时间轴。未导入音乐时所用的速度为推荐值。遇到变速、无鼓点或倍速判断错误，请手动调整。转身、卡点和身份稳定性需看生成结果评估。
 
 ## 经典版与验收
 
