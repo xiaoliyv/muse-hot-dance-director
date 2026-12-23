@@ -1,8 +1,8 @@
 {
-  "version": "2.8.6",
+  "version": "3.1.0",
   "rule": "优先从本服装库选择衣服并搭配BGM;用户指定优先,其次库内未用且匹配BGM/季节,库内轮换用完或用户要求新款才自创",
   "character": "assets/character-reference.png 人物锁死,只取服装不取模特脸发型背景",
-  "count": 199,
+  "count": 207,
   "items": [
     {
       "id": "WARD-001",
@@ -3668,6 +3668,166 @@
         "头饰翅膀道具可带,注意不遮脸"
       ],
       "wall_id": "W01"
+    },
+    {
+      "id": "WARD-200",
+      "name": "黑色镂空抹胸短裙",
+      "file": "assets/wardrobe/WARD-200-黑色镂空抹胸短裙.webp",
+      "original_file": "女团擦边服1",
+      "category": "女团擦边",
+      "bgm": {
+        "genre": "抖音擦边女团舞",
+        "bpm": 120,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W11 炭灰极简",
+      "dance_focus": "弹臀三下+腰线切拍",
+      "notes": [
+        "贴合度高:确保服装完整不滑落不走光",
+        "黑色镂空设计,突出腰线和臀部曲线",
+        "短裙长度适中,适合扭臀动作"
+      ],
+      "wall_id": "W11"
+    },
+    {
+      "id": "WARD-201",
+      "name": "酒红丝绒包臀裙",
+      "file": "assets/wardrobe/WARD-201-酒红丝绒包臀裙.webp",
+      "original_file": "女团擦边服2",
+      "category": "女团擦边",
+      "bgm": {
+        "genre": "抖音擦边女团舞",
+        "bpm": 112,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W03 暖浅灰斜阳",
+      "dance_focus": "腰线切拍+臀浪滑步",
+      "notes": [
+        "贴合度高:确保服装完整不滑落不走光",
+        "丝绒材质贴身,突出臀部曲线",
+        "酒红色性感,适合侧影杀"
+      ],
+      "wall_id": "W03"
+    },
+    {
+      "id": "WARD-202",
+      "name": "白色蕾丝吊带裙",
+      "file": "assets/wardrobe/WARD-202-白色蕾丝吊带裙.webp",
+      "original_file": "女团擦边服3",
+      "category": "女团擦边",
+      "bgm": {
+        "genre": "抖音擦边女团舞",
+        "bpm": 108,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W09 暖灰树影",
+      "dance_focus": "臀浪滑步+慢扭定格",
+      "notes": [
+        "贴合度高:确保服装完整不滑落不走光",
+        "白色蕾丝清纯与性感并存",
+        "吊带设计露出肩线,适合甩发顶胯"
+      ],
+      "wall_id": "W09"
+    },
+    {
+      "id": "WARD-203",
+      "name": "黑色亮片吊带裙",
+      "file": "assets/wardrobe/WARD-203-黑色亮片吊带裙.webp",
+      "original_file": "女团擦边服4",
+      "category": "女团擦边",
+      "bgm": {
+        "genre": "抖音擦边女团舞",
+        "bpm": 124,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W06 浅灰斑驳水渍",
+      "dance_focus": "甩发顶胯+前后顶胯",
+      "notes": [
+        "贴合度高:确保服装完整不滑落不走光",
+        "亮片设计在灯光下闪烁,适合快速动作",
+        "黑色吊带裙修身,突出腰臀曲线"
+      ],
+      "wall_id": "W06"
+    },
+    {
+      "id": "WARD-204",
+      "name": "粉色网纱蓬蓬裙",
+      "file": "assets/wardrobe/WARD-204-粉色网纱蓬蓬裙.webp",
+      "original_file": "女团擦边服5",
+      "category": "女团擦边",
+      "bgm": {
+        "genre": "抖音擦边女团舞",
+        "bpm": 120,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W01 浅灰横缝",
+      "dance_focus": "侧影杀+回眸甩臀",
+      "notes": [
+        "贴合度高:确保服装完整不滑落不走光",
+        "粉色网纱甜美,适合回眸杀",
+        "蓬蓬裙摆增加舞蹈动感"
+      ],
+      "wall_id": "W01"
+    },
+    {
+      "id": "WARD-205",
+      "name": "黑色皮质短裙",
+      "file": "assets/wardrobe/WARD-205-黑色皮质短裙.webp",
+      "original_file": "女团擦边服6",
+      "category": "女团擦边",
+      "bgm": {
+        "genre": "抖音擦边女团舞",
+        "bpm": 132,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W11 炭灰极简",
+      "dance_focus": "前后顶胯+弹臀三下",
+      "notes": [
+        "贴合度高:确保服装完整不滑落不走光",
+        "皮质材质性感,适合高BPM快节奏",
+        "短裙长度适合大幅度扭臀"
+      ],
+      "wall_id": "W11"
+    },
+    {
+      "id": "WARD-206",
+      "name": "红色丝绒吊带裙",
+      "file": "assets/wardrobe/WARD-206-红色丝绒吊带裙.webp",
+      "original_file": "女团擦边服7",
+      "category": "女团擦边",
+      "bgm": {
+        "genre": "抖音擦边女团舞",
+        "bpm": 108,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W02 深灰做旧竖缝",
+      "dance_focus": "回眸甩臀+臀浪滑步",
+      "notes": [
+        "贴合度高:确保服装完整不滑落不走光",
+        "红色丝绒高贵性感,适合慢扭定格",
+        "吊带设计露出锁骨和肩线"
+      ],
+      "wall_id": "W02"
+    },
+    {
+      "id": "WARD-207",
+      "name": "黑色镂空连体衣",
+      "file": "assets/wardrobe/WARD-207-黑色镂空连体衣.webp",
+      "original_file": "女团擦边服8",
+      "category": "女团擦边",
+      "bgm": {
+        "genre": "抖音擦边女团舞",
+        "bpm": 96,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W11 炭灰极简",
+      "dance_focus": "慢扭定格+腰线切拍",
+      "notes": [
+        "贴合度高:确保服装完整不滑落不走光",
+        "镂空设计大胆,适合慢速撩人动作",
+        "连体衣修身,突出整体曲线"
+      ],
+      "wall_id": "W11"
     }
   ]
 }

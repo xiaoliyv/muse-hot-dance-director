@@ -78,6 +78,24 @@ function prepare(input,music) {
     o.limits=[...limits];
     o.space??="固定";
   }
+  // Add douyin hip dance specific logic
+  if(outfit && outfit.category === "女团擦边") {
+    o.douyin_hip_dance = true;
+    o.genre = "抖音擦边女团舞";
+    // BPM adaptive selection
+    if(music && music.bpm) {
+      if(music.bpm >= 96 && music.bpm <= 108) {
+        o.dance_style = "慢扭定格";
+        o.preferred_dances = ["D64", "D66"];
+      } else if(music.bpm > 108 && music.bpm <= 128) {
+        o.dance_style = "标准卡点";
+        o.preferred_dances = ["D59", "D60", "D61", "D63"];
+      } else if(music.bpm > 128) {
+        o.dance_style = "快节奏";
+        o.preferred_dances = ["D62", "D65"];
+      }
+    }
+  }
   if(o.scene==null) o.scene="原图场景仅供观察";
   const recent=history(o).slice(-20).map(v=>v.dance_id).filter(Boolean);
   if(recent.length && Array.isArray(o.recent??[])) o.recent=[...new Set([...(o.recent??[]),...recent])];
@@ -99,8 +117,12 @@ function direct(o,m,d,sheet,scope,restrictions) {
   const hookId=o.hook_id || pick([...preferred,"HOOK-C","HOOK-A"],last.hook_id);
   const hook=lookup(choreography.hooks,hookId,"开场");
   const template=templates.templates.find(v=>v.hook===hookId);
-  const mid=fit?.mid.match(/^MID-[A-Z]+/)[0] ||
+  let mid=fit?.mid.match(/^MID-[A-Z]+/)[0] ||
     choreography.mid_lines.find(v=>v.fit.includes(category))?.id || template.mid;
+  // Add douyin hip dance specific mid line selection
+  if(o.douyin_hip_dance) {
+    mid = "MID-BODY"; // Use body line for hip dance
+  }
   const preferredWall=o.outfit?.wall_id;
   const allowed=fit?.wall_ids || walls.map(v=>v.id);
   const ordered=allowed.includes(preferredWall)?[preferredWall,...allowed]:allowed;
@@ -129,6 +151,16 @@ function direct(o,m,d,sheet,scope,restrictions) {
     actions[1]="肩线回中";
     actions[2]="左肩应拍";
     actions[3]="保持肩线，抬眼停住";
+  }
+  // Add douyin hip dance specific action guidance
+  if(o.douyin_hip_dance) {
+    const hipDanceGuidance = choreography.douyin_hip_dance;
+    if(hipDanceGuidance) {
+      // Add eye contact guidance
+      actions.push("眼神主动勾镜头，挑眉微笑");
+      // Add hip bounce guidance
+      actions.push("臀部弹跳有弹簧感，频率匹配BPM");
+    }
   }
   const p=60/m.bpm;
   const times=[0,p,2*p,Math.min(1.75,(p>.58?2.5:3)*p)];
@@ -159,6 +191,9 @@ function direct(o,m,d,sheet,scope,restrictions) {
   if(!fit && o.outfit)flags.push("未指定曲风，按速度筛选服装，请复核穿搭与音乐是否协调。");
   if(o.outfit&&fit&&!fit.wardrobe.includes(category)) flags.push("指定服装与曲风推荐不一致，已保留指定服装。");
   if(Math.abs(m.beat_offset_s||0)>.02) flags.push("起点与估计节拍相差 "+Math.abs(m.beat_offset_s).toFixed(3)+" 秒，先试听校准。");
+  if(o.douyin_hip_dance) {
+    flags.push("抖音擦边女团舞模式:眼神要主动勾镜头,臀部动作要有弹簧感,注意BPM自适应。");
+  }
   const line=lookup(choreography.mid_lines,mid,"中段");
   const rhythm=safe?"中段保持轻盈，动作幅度服从穿搭和脚位限制。" :
     ({"MID-BODY":"中段强调肩线和重心对拍。","MID-QIPAO":"中段强调身韵，避免迈大步。","MID-SKIRT":"中段强调轻快节奏，保持下摆稳定。"}[line.id]);
@@ -176,10 +211,12 @@ function direct(o,m,d,sheet,scope,restrictions) {
     templates.negative+"保持穿搭完整，避免遮挡五官，禁止换人、换景、切镜、文字、水印和对白。"
   ].join("\n");
   const record={dance_id:d.id,wardrobe_id:o.outfit?.id||null,wall_id:wall.id,hook_id:hookId,mid_line_id:mid,
-    camera:camera.id,ending,signature_move:signature,bpm:m.bpm,opening_gesture:actions[0],light:wall.light};
+    camera:camera.id,ending,signature_move:signature,bpm:m.bpm,opening_gesture:actions[0],light:wall.light,
+    douyin_hip_dance:o.douyin_hip_dance||false,dance_style:o.dance_style||null};
   return {still,video,details:{mode:"cement",director_version:director.version,reference:o.reference,
     outfit_file:o.outfit?.file||null,genre:fit?.bgm||null,space:d.space,approach,opening,record,flags,
     anchors,framing:{head:fc.head_range,shoes:fc.shoe_pass_range,min_height:fc.person_min_height},
-    template_id:template.id,action_limit:cap,gesture_ratio_max:density.gesture_ratio_max}};
+    template_id:template.id,action_limit:cap,gesture_ratio_max:density.gesture_ratio_max,
+    douyin_hip_dance:o.douyin_hip_dance||false,dance_style:o.dance_style||null}};
 }
 module.exports={prepare,direct};
