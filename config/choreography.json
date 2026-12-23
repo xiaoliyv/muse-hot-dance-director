@@ -164,8 +164,16 @@
   },
   "action_density": {
     "max_main_actions_10s": 8,
-    "gesture_ratio_max": 0.4,
+    "gesture_ratio_max": 0.3,
     "one_main_per_beat": true,
     "fast_bpm_over_128": "减一个主动作加大定格"
-  }
+  },
+  "audience_rules": [
+    "开头去模板眼神带情绪",
+    "每条一个标志动作",
+    "手势≤30%",
+    "结尾呼应开头促重播",
+    "水泥墙光线轮换",
+    "质感去塑料"
+  ]
 }
