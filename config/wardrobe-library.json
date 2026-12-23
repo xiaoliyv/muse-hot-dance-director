@@ -1,8 +1,8 @@
 {
-  "version": "3.1.0",
+  "version": "3.3.0",
   "rule": "优先从本服装库选择衣服并搭配BGM;用户指定优先,其次库内未用且匹配BGM/季节,库内轮换用完或用户要求新款才自创",
   "character": "assets/character-reference.png 人物锁死,只取服装不取模特脸发型背景",
-  "count": 207,
+  "count": 212,
   "items": [
     {
       "id": "WARD-001",
@@ -3828,6 +3828,106 @@
         "连体衣修身,突出整体曲线"
       ],
       "wall_id": "W11"
+    },
+    {
+      "id": "WARD-208",
+      "name": "红色丝绸旗袍",
+      "file": "assets/wardrobe/WARD-208-红色丝绸旗袍.webp",
+      "original_file": "旗袍擦边服1",
+      "category": "旗袍擦边",
+      "bgm": {
+        "genre": "旗袍擦边舞",
+        "bpm": 102,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W03 暖浅灰斜阳",
+      "dance_focus": "扭腰三段式+摆胯回眸",
+      "notes": [
+        "贴合度高:确保服装完整不滑落不走光",
+        "红色丝绸高贵性感,侧面高开衩展示腿部线条",
+        "修身剪裁贴身,扭腰时曲线毕露"
+      ],
+      "wall_id": "W03"
+    },
+    {
+      "id": "WARD-209",
+      "name": "黑色缎面旗袍",
+      "file": "assets/wardrobe/WARD-209-黑色缎面旗袍.webp",
+      "original_file": "旗袍擦边服2",
+      "category": "旗袍擦边",
+      "bgm": {
+        "genre": "旗袍擦边舞",
+        "bpm": 114,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W11 炭灰极简",
+      "dance_focus": "摆胯回眸+扶腰撩人",
+      "notes": [
+        "贴合度高:确保服装完整不滑落不走光",
+        "黑色缎面光泽感强,舞动时更有韵味",
+        "收腰设计突出腰臀曲线"
+      ],
+      "wall_id": "W11"
+    },
+    {
+      "id": "WARD-210",
+      "name": "酒红色旗袍",
+      "file": "assets/wardrobe/WARD-210-酒红色旗袍.webp",
+      "original_file": "旗袍擦边服3",
+      "category": "旗袍擦边",
+      "bgm": {
+        "genre": "旗袍擦边舞",
+        "bpm": 116,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W02 深灰做旧竖缝",
+      "dance_focus": "兰花指撩人+扶腰撩人",
+      "notes": [
+        "贴合度高:确保服装完整不滑落不走光",
+        "酒红色优雅性感,袖口设计配合兰花指",
+        "修身剪裁,适合手部撩人动作"
+      ],
+      "wall_id": "W02"
+    },
+    {
+      "id": "WARD-211",
+      "name": "紫色旗袍",
+      "file": "assets/wardrobe/WARD-211-紫色旗袍.webp",
+      "original_file": "旗袍擦边服4",
+      "category": "旗袍擦边",
+      "bgm": {
+        "genre": "旗袍擦边舞",
+        "bpm": 128,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W09 暖灰树影",
+      "dance_focus": "开衩腿部展示+蹲姿撩人",
+      "notes": [
+        "贴合度高:确保服装完整不滑落不走光",
+        "紫色神秘优雅,侧面高开衩展示腿部线条",
+        "适合快节奏动作,视觉冲击强"
+      ],
+      "wall_id": "W09"
+    },
+    {
+      "id": "WARD-212",
+      "name": "金色旗袍",
+      "file": "assets/wardrobe/WARD-212-金色旗袍.webp",
+      "original_file": "旗袍擦边服5",
+      "category": "旗袍擦边",
+      "bgm": {
+        "genre": "旗袍擦边舞",
+        "bpm": 98,
+        "rule": "强拍0.00落点,中心强拍4-6秒"
+      },
+      "cement_wall": "W06 浅灰斑驳水渍",
+      "dance_focus": "全身波浪+快慢结合",
+      "notes": [
+        "贴合度高:确保服装完整不滑落不走光",
+        "金色高贵奢华,丝绸材质光泽感强",
+        "修身剪裁,适合波浪动作和快慢结合"
+      ],
+      "wall_id": "W06"
     }
   ]
 }
