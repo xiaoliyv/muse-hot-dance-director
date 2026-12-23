@@ -23,7 +23,7 @@
 
 ### 📊 更新统计
 - **版本号**：2.8.6 → 3.1.0（重大升级）
-- **服装总数**：199 套 → 207 套（新增 8 套专用服装）
+- **服装总数**：199 套 → 212 套（新增 8 套专用服装）
 - **舞蹈总数**：58 套 → 66 套（新增 8 套专用舞蹈）
 - **配置文件**：8 个文件全部升级到 3.1.0
 
@@ -65,7 +65,7 @@
 ### ⚙️ 配置文件（已更新）
 - `config/matching.json` - 配套规则配置（v3.1.0）
 - `config/choreography.json` - 编舞规则配置（v3.1.0）
-- `config/wardrobe-library.json` - 服装库 207 套（v3.1.0）
+- `config/wardrobe-library.json` - 服装库 212 套（v3.1.0）
 - `config/camera.json` - 运镜配置（v3.1.0）
 - `config/director.json` - 导演配置（v3.1.0）
 - `config/audio.json` - 音频配置（v3.1.0）

@@ -121,7 +121,7 @@ v3.2.0 是一个专注化的重大更新，移除了所有非女团舞舞蹈，�
 - [SKILL.md](SKILL.md) - 完整使用说明（v3.2.0）
 - [CHANGELOG_v3.2.0.md](CHANGELOG_v3.2.0.md) - 详细更新日志
 - [references/dances.json](references/dances.json) - 舞蹈库（12 套）
-- [config/wardrobe-library.json](config/wardrobe-library.json) - 服装库（207 套）
+- [config/wardrobe-library.json](config/wardrobe-library.json) - 服装库（212 套）
 
 ---
 
