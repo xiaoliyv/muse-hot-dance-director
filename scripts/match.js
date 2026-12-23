@@ -3,6 +3,7 @@
 const rules = require("../config/wardrobe.json");
 const dances = require("../references/dances.json");
 const Beat = require("./beat-engine.js");
+const Direction = require("./direction.js");
 const scope = {
   "上装":"只换上装，保留下装、鞋与未指定的配件",
   "外套":"只替换或加穿外套，保留内搭、下装和鞋",
@@ -15,6 +16,13 @@ const scope = {
 const space = ["固定","原地","侧步"];
 const limits = ["长裙","窄裙","高跟","宽袖","硬肩","紧边","半身","下缘紧","易滑"];
 const members = (d, list) => list.includes(Number(d.id.slice(1)));
+function validateMusic(o) {
+  for (const [key,lo,hi] of [["start_s",0,Infinity],["bpm",80,160],["hit",4,6]]) {
+    if(o[key]!=null&&(!Number.isFinite(o[key])||o[key]<lo||o[key]>hi)) throw Error(key+" 超出范围。");
+  }
+  if ((o.bpm!=null)!==(o.hit!=null)) throw Error("校准时速度和片内主拍需一起提供。");
+  if (o.bpm!=null && o.start_s==null) throw Error("校准时必须指定原曲起点。");
+}
 function validate(o) {
   if(!o || typeof o!=="object" || Array.isArray(o)) throw Error("需要 Muse 看图后填写的观察记录。");
   for (const key of ["identity","garment","scene"]) {
@@ -28,11 +36,7 @@ function validate(o) {
   if(o.groove!=null&&!Object.hasOwn(rules.groove,o.groove))throw Error("律动类型不在配置内。");
   if(o.recent!=null&&(!Array.isArray(o.recent)||o.recent.some(id=>!dances.some(d=>d.id===id)))) throw Error("近期编号无效。");
   if(o.accent!=null&&typeof o.accent!=="boolean")throw Error("accent 应为布尔值。");
-  for (const [key,lo,hi] of [["start_s",0,Infinity],["bpm",80,160],["hit",4,6]]) {
-    if(o[key]!=null&&(!Number.isFinite(o[key])||o[key]<lo||o[key]>hi)) throw Error(key+" 超出范围。");
-  }
-  if ((o.bpm!=null)!==(o.hit!=null)) throw Error("校准时速度和片内主拍需一起提供。");
-  if (o.bpm!=null && o.start_s==null) throw Error("校准时必须指定原曲起点。");
+  validateMusic(o);
   return o;
 }
 function shortlist(o,m) {
@@ -65,7 +69,8 @@ function shortlist(o,m) {
   return fresh.length?fresh:ranked;
 
 }
-function makeJob(o,m) {
+function makeJob(input,m) {
+  const o=Direction.prepare(input,m);
   const winners=shortlist(o,m);
   if(!winners.length) throw Error("没有符合全部限制的动作，改为小幅肩部律动。");
   const d=winners[0].dance;
@@ -97,6 +102,7 @@ function makeJob(o,m) {
   if(o.limits.includes("宽袖"))restrictions.push("袖口远离脸部，两臂不交叉");
   if(o.limits.includes("硬肩"))restrictions.push("肘部低于肩线");
   if(o.limits.includes("紧边"))restrictions.push("收窄横向动作，手臂留在画内");
+  const directed=o.mode==="cement"?Direction.direct(o,m,d,sheet,scope[o.scope],restrictions):null;
   const video=[
     "使用已核对的换装定妆图 F 作为唯一视频首帧，人物从第一帧起就穿好目标服装。10 秒，9:16 竖屏，24 fps，固定机位，一镜到底，正常速度。",
     "全程保持 F 同一个人的脸、身形、肤色和发型。"+o.identity+"。服装锁定为 F 的穿搭，"+o.garment+"。"+o.scene+"。",
@@ -111,6 +117,8 @@ function makeJob(o,m) {
   ].join("\n");
   const plan={format:"muse-dance-v1.5",...sheet,offset_s:m.start,source_hit_s:+(m.start+sheet.hit).toFixed(3),
     source:m.quality,music_loaded:true,groove:o.groove||m.groove,alternatives:winners.slice(0,3).map(({id,name,reason})=>({id,name,reason}))};
-  return {still,video,plan};
+  plan.beat_offset_s=m.beat_offset_s??null;
+  if(directed) return {still:directed.still,video:directed.video,plan:{...plan,...directed.details}};
+  return {still,video,plan:{...plan,mode:"classic"}};
 }
-module.exports={validate,shortlist,makeJob,scope,limits};
+module.exports={validateMusic,validate,shortlist,makeJob,scope,limits};

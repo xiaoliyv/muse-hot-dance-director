@@ -20,8 +20,10 @@ for(let b=80;b<=160;b+=.5)for(let i=400;i<=600;i++){
   assert.equal(s.segments[6].end,10);
   assert.equal(s.segments[3].start,hit);
   assert.equal(s.segments.length,7);
+  assert.equal(s.segments[6].start,9.2);
+  assert(Beat.plan(all[31],b,hit).segments[6].start===9.2);
   for(const seg of s.segments){
-    if(seg.start>0)assert(s.beats.includes(seg.start));
+    if(seg.start>0 && seg!==s.segments[6])assert(s.beats.includes(seg.start));
     assert(seg.end-seg.start>=.499);
   }
 }

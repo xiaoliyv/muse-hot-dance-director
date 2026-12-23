@@ -30,6 +30,19 @@ def render(report):
           <div><b>{time:.3f} s</b><small>#{frame['index']:03d}</small></div>
           <p>{escape(caption)}</p>{annotation}
         </article>""")
+    audio = report.get("audio", {})
+    audio_line = ""
+    if "lufs" in audio:
+        result = "达标" if audio["status"] == "pass" else "需调整"
+        fade = f" · 已应用 {audio['fade_out_s']:g} 秒淡出" if "fade_out_s" in audio else ""
+        audio_line = (f'<div class="stats">音轨实测 {audio["lufs"]:.2f} LUFS · 真峰值 '
+                      f'{audio["true_peak_dbtp"]:.2f} dBTP · {result}{fade}</div>')
+    if report.get("dance", {}).get("record"):
+        record = report["dance"]["record"]
+        if isinstance(record, dict):
+            summary = " · ".join(str(record.get(k) or "自选") for k in
+                                 ("wardrobe_id", "wall_id", "hook_id", "camera", "ending"))
+            audio_line += f'<div class="stats">{escape(summary)}</div>'
     warnings = "".join(f"<li>{escape(msg)}</li>" for msg in report["notes"])
     notices = f'<ul>{warnings}</ul>' if warnings else ""
     return f"""<!doctype html>
@@ -65,7 +78,7 @@ footer{{margin-top:20px;color:#53645f;font-size:13px}}
 <h1>{name}</h1>
 <div class="stats">{video['width']} × {video['height']} &nbsp; / &nbsp;
 {video['avg_fps']:g} fps（平均） &nbsp; / &nbsp; {video['duration_s']:.3f} s
-&nbsp; / &nbsp; 共 {video['frame_count']} 帧，抽取 {report['exported']} 张</div>
+&nbsp; / &nbsp; 共 {video['frame_count']} 帧，抽取 {report['exported']} 张</div>{audio_line}
 </header>
 <aside><strong>先看头脚，再看动作。</strong>
 点击图片查看原尺寸。对照首帧检查发型、服装、配饰和背景，连续播放确认动作时机与出画区间。

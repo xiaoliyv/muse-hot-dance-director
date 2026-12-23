@@ -59,7 +59,9 @@ class Schedule(unittest.TestCase):
 
     def test_default(self):
         records = ex.schedule(SAMPLE, 10, CFG)
-        self.assertEqual(len(records), 26)
+        required = CFG["acceptance"]["checkpoints_s"]
+        for t in required:
+            self.assertLessEqual(min(abs(f["time_s"]-t) for f in records),1/48+1e-6)
         indices = [row["index"] for row in records]
         self.assertEqual(indices, sorted(set(indices)))
         self.assertTrue({0, 12, 48, 115, 120, 125, 158, 182, 192, 206, 221, 239}
@@ -135,7 +137,7 @@ class PackagedExample(unittest.TestCase):
     def test_annotated_gallery_is_complete(self):
         folder = ROOT / "examples" / "demo-review"
         report = json.loads((folder / "manifest.json").read_text(encoding="utf-8"))
-        self.assertEqual(report["version"], CFG["version"])
+        self.assertEqual(report["version"], "1.5.0")  # historical hand-annotated fixture
         self.assertEqual(report["visual_review"], "annotated")
         self.assertEqual(report["exported"], 26)
         self.assertEqual(ex.render(report), (folder / "index.html").read_text(encoding="utf-8"))
@@ -157,9 +159,12 @@ class VideoIntegration(unittest.TestCase):
             v = result["video"]
             self.assertEqual((v["width"], v["height"], v["frame_count"]), (720, 1280, 240))
             self.assertEqual((v["avg_fps"], v["duration_s"]), (24, 10))
-            self.assertEqual(result["notes"], [])
+            self.assertEqual(ex.compare_specs(v, CFG["target"]), [])
+            self.assertEqual(result["audio"]["code"], "AUDIO_OFF")
+            self.assertIn("AUDIO_OFF", result["notes"][0])
             self.assertEqual(result["exported"], len(list(out.glob("*.jpg"))))
-            self.assertEqual(result["exported"], 26)
+            self.assertEqual(result["exported"], len(ex.schedule(SAMPLE,10,CFG)))
+            self.assertTrue({0, 36, 239} <= {f["index"] for f in result["frames"]})
             self.assertEqual(json.loads((out / "manifest.json").read_text(encoding="utf-8")), result)
             parser = Gallery()
             parser.feed((out / "index.html").read_text(encoding="utf-8"))
@@ -182,7 +187,9 @@ class VideoIntegration(unittest.TestCase):
                     str(clip), str(out), "0.04", "0.08", "0.199"])
             report = json.loads((out / "manifest.json").read_text(encoding="utf-8"))
             self.assertEqual([f["index"] for f in report["frames"]], [0, 1, 2, 4])
-            self.assertEqual(len(report["notes"]), 3)
+            self.assertEqual(len(ex.compare_specs(report["video"], CFG["target"])), 3)
+            self.assertEqual(report["audio"]["status"], "off")
+            self.assertIn("AUDIO_OFF",report["notes"][-1])
 
     def test_invalid_clip(self):
         with tempfile.TemporaryDirectory() as tmp:

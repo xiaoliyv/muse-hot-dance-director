@@ -72,7 +72,7 @@ summary{cursor:pointer;font-weight:600;padding:9px 0}footer{padding:18px 0 0}
 @media(max-width:830px){#quick{grid-template-columns:1.35fr 1.15fr 1fr}#trending{grid-column:auto}#quick button{white-space:normal;font-size:13px}}
 </style></head>
 <body><main>
-<header><div class="brand"><span class="logo">MUSE<span class="mark">.</span></span><h1>抖音编舞台</h1></div><small>v1.4 &nbsp; / &nbsp; 抖音卡点新选 20 套 &nbsp; / &nbsp; 共 58 套 &nbsp; / &nbsp; 10 秒竖屏</small></header>
+<header><div class="brand"><span class="logo">MUSE<span class="mark">.</span></span><h1>抖音编舞台</h1></div><small>经典模式 v1.4 &nbsp; / &nbsp; 定格 0.8 秒 &nbsp; / &nbsp; 共 58 套 &nbsp; / &nbsp; 10 秒竖屏</small></header>
 <section class="panel dark" aria-label="BGM 卡点">
 <div class="heading"><h2>01　选一段音乐，找到主拍</h2><div class="row" style="margin:0">
 <input type="file" id="audio" accept="audio/*,video/mp4,.m4a,.mp3,.wav" hidden>
@@ -234,8 +234,11 @@ const Beat = (() => {
     const at = i => round(hit + p*i);
     const n = dance.counts ? 2 : Math.round(1 / p);
     const last = Math.min(Math.round((9.2-hit)/p), Math.floor((9.50-hit)/p+1e-8));
+    // The final pose is a 0.8 s constraint. Only the preceding change follows the grid.
+    const freeze = loop ? at(last) : 9.2;
+    const settle = Math.round((n+(freeze-hit)/p)/2);
     const cuts = [0,at(Math.round((-hit/p-n)/2)),at(-n),round(hit),at(n),
-                  at(Math.round((n+last)/2)),at(last),10];
+                  at(settle),freeze,10];
     const moves = [...dance.moves, loop
       ? "放松收势，沿最短路径回到参考图的手位、脚位与视线，让下一轮第一拍能自然接上。"
       : "保持刚才的姿势和视线至末帧，定格收尾。"];

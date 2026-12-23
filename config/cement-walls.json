@@ -1,5 +1,5 @@
 {
-  "version": "1.6.0",
+  "version": "2.8.6",
   "rule": "background_always_cement_wall_rotate_no_repeat_in_series",
   "walls": [
     {
@@ -37,7 +37,7 @@
     {
       "id": "W05",
       "name": "米灰粗糙",
-      "wall": "米灰色粗糙水泥墙，细密砂感，无明显拼缝",
+      "wall": "米灰色粗糙水泥墙，细密砂感，一道浅竖缝",
       "light": "右前方晨光",
       "ground": "米灰水泥地面",
       "pairing": "酒红/驼色/复古"
@@ -85,7 +85,7 @@
     {
       "id": "W11",
       "name": "炭灰极简",
-      "wall": "炭灰色近黑水泥墙，无拼缝，质感细腻",
+      "wall": "炭灰水泥墙，竖缝可辨，保留中间调与细微砂感",
       "light": "左前方聚光感日光",
       "ground": "炭灰水泥地面",
       "pairing": "亮色连衣裙/银色/舞台"

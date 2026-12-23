@@ -11,8 +11,10 @@ from pathlib import Path
 
 if __package__:
     from .review_page import render
+    from . import audio_qc
 else:
     from review_page import render
+    import audio_qc
 
 CONFIG = Path(__file__).resolve().parents[1] / "config" / "director.json"
 
@@ -113,6 +115,8 @@ def schedule(times, duration, config, boundaries=None):
             raise ValueError(f"检查点须为有限秒数，范围为 0 ≤ t < {duration:g}。末帧会自动加入。")
     else:
         points = [(s["start"], s["cue"]) for s in config["segments"]]
+        for t in config.get("acceptance", {}).get("checkpoints_s", []):
+            add(t, f"必查 {t:g}s")
         for check in config["extra_checks"]:
             add(check["at"], check["cue"])
     for t, cue in points:
@@ -191,11 +195,27 @@ def load_plan(path):
         if not (hit <= t < segments[3]["end"] and abs(t - hit - j*30/bpm) < 0.0011):
             raise ValueError("半拍与主拍或 BPM 不匹配。")
         accent["at"] = t
+    offset = float(item.get("offset_s", 0))
+    if not math.isfinite(offset) or offset < 0:
+        raise ValueError("原曲偏移无效。")
+    opening = item.get("opening", [])
+    if not isinstance(opening, list) or len(opening) not in (0, 4):
+        raise ValueError("开场应为三击和一次定格。")
+    previous = -1
+    for i, point in enumerate(opening):
+        if not isinstance(point, dict) or not isinstance(point.get("cue"), str):
+            raise ValueError("开场缺少说明。")
+        t = float(point["at"])
+        if not previous < t < 2 or (i == 0 and t != 0):
+            raise ValueError("开场时刻无效。")
+        previous = point["at"] = t
     return {"accents": accents, "id": str(item["id"]), "name": str(item["name"]), "bpm": bpm,
-            "hit": hit, "segments": segments, "offset_s": float(item.get("offset_s", 0))}
+            "hit": hit, "segments": segments, "offset_s": offset, "opening": opening,
+            "loop": bool(item.get("loop")), "record": item.get("record"),
+            "mode": item.get("mode", "classic"), "flags": [str(v) for v in item.get("flags", [])]}
 
 
-def review(clip, out, boundaries, plan=None):
+def review(clip, out, boundaries, plan=None, *, measured_audio=None):
     if not clip.is_file():
         raise ValueError(f"找不到本地视频文件 {clip}")
     if out.is_symlink() or (out.exists() and (not out.is_dir() or any(out.iterdir()))):
@@ -207,12 +227,15 @@ def review(clip, out, boundaries, plan=None):
         dance = load_plan(plan)
         hit = dance["hit"]
         config["segments"] = dance["segments"]
-        config["extra_checks"] = [
+        config["extra_checks"].extend([
             {"at": hit - 0.12, "cue": "重拍前 · 检查预备动作是否完整"},
             {"at": hit + 0.12, "cue": "重拍后 · 对照落点与回弹"},
             {"at": 8.0, "cue": "检查头脚完整性"},
             {"at": 8.6, "cue": "核实脚位与收势"},
-        ]
+        ])
+        config["extra_checks"].extend(
+            {"at": point["at"], "cue": f"开场 {i} · {point['cue']}"}
+            for i, point in enumerate(dance["opening"], 1))
         config["extra_checks"].extend(
             {"at": point["at"], "cue": f"半拍 {i} · {point['cue']}"}
             for i, point in enumerate(dance["accents"], 1))
@@ -224,8 +247,15 @@ def review(clip, out, boundaries, plan=None):
         "notes": compare_specs(video, config["target"]), "visual_review": "pending",
         "exported": len(frames), "frames": frames
     }
+    audio = measured_audio if measured_audio is not None else audio_qc.measure(clip)
+    report["audio"] = audio
+    if audio["status"] != "pass":
+        report["notes"].append((audio.get("code") or "音频待核对") + " · " + audio["reason"])
     if plan is not None:
         report.update(mode="dance", dance=dance)
+        report["notes"].extend(dance["flags"])
+        if not dance["loop"] and dance["segments"][-1]["start"] > config["hard_lock"]["timeline"]["freeze_s"]:
+            report["notes"].append("TEMPO_RUSH · 旧节拍单的结尾定格短于 0.8 秒。")
         if video["duration_s"] <= dance["hit"]:
             report["notes"].append("视频在主拍前已结束，无法检查重拍动作。")
     out.parent.mkdir(parents=True, exist_ok=True)
@@ -243,7 +273,7 @@ def review(clip, out, boundaries, plan=None):
 
 def main():
     parser = argparse.ArgumentParser(
-        description="Muse v1.5 · 按实际拍点和视频帧导出检查图、清单和离线查看页。",
+        description="Muse · 按实际拍点和视频帧导出检查图、清单和离线查看页。",
         epilog="示例：python3 scripts/extract_frames.py clip.mp4 review 4.8 5 5.2")
     parser.add_argument("clip", type=Path, help="本地视频")
     parser.add_argument("out_dir", nargs="?", type=Path, default=Path("check_frames"),

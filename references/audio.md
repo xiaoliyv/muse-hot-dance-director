@@ -1,11 +1,13 @@
-# 音频规范 v2.7.4
+# 成片音频复核 · v2.8.6
 
-- 响度统一 **-14 LUFS**，真峰值 ≤-1dB，不爆音；出片测响度，偏差 >±1 LUFS 报 AUDIO_OFF。
-- 开头不淡入，0.00 强拍直接落点；结尾淡出 0.3 秒，定格自然收尾。
-- BGM 截 10 秒能量集中段，强拍 0.00、中心强拍 4–6 秒与动作对齐。
-- BGM 入库时测响度标注，制作时自动调到统一标准。
+目标为综合响度 −14 LUFS，允许偏差 ±1 LU。真峰值不高于 −1 dBTP，开头不淡入，结尾淡出 0.3 秒。测量对象为编码后的成片音轨。
 
-处理命令（先截 10 秒强拍段再调响度，采样率固定 48kHz；不要对整首 BGM 调完再靠 -shortest 截）：
-```
-ffmpeg -i in.mp4 -ss <BGM截取起点秒> -t 10 -i bgm.mp3 -filter_complex "[1:a]loudnorm=I=-14:TP=-1:LRA=11,aresample=48000,afade=t=out:st=9.7:d=0.3[a]" -map 0:v -map "[a]" -c:v copy -c:a aac -b:a 192k -t 10 out.mp4
-```
+自动任务先截出 10 秒 48 kHz 双声道 WAV。封装脚本按配置应用响度归一、重采样、长度校正和尾部淡出，用 AAC 192 kb/s 编码。编码后如真峰值超限，最多再尝试两次增加峰值余量，每次从同一份原始 WAV 开始，不重复截歌或叠加淡出。音轨数、轨道起点、时长和视频帧数也要复核。
+
+验收页和 manifest.json 会给出 LUFS、dBTP 和判定。响度异常、峰值超标、静音或没有音轨时报告 AUDIO_OFF，测量失败标明待复核。只抽帧时保留原音轨。成片的清晰度、歌词、开场强拍和音乐是否自然收尾仍需试听。
+
+单独复测时可以运行以下命令，读取 input_i 与 input_tp。
+
+~~~bash
+ffmpeg -hide_banner -nostats -i dance.mp4 -vn -af loudnorm=I=-14:TP=-1:LRA=11:print_format=json -f null -
+~~~

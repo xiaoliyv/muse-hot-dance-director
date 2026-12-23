@@ -72,10 +72,25 @@ function analyse(x,o) {
       quality:o.bpm!=null?"指定校拍值":"自动估拍 · "+guess.quality};
   }
   if(!winner)throw Error("此段静音或没有找到可靠的中心鼓点。换段试听或用已校对的起点、BPM 与片内主拍，勿假报实测。");
+  // Shift only auto-selected excerpts. Keep an explicitly requested offset sample-exact.
+  const period=60/winner.bpm;
+  const phase=winner.hit-Math.round(winner.hit/period)*period;
+  if(o.start_s==null && Math.abs(phase)>.02){
+    const from=Math.round(winner.start*RATE);
+    const shifts=[phase,phase-period,phase+period].map(t=>Math.round(t*RATE))
+      .filter(n=>from+n>=0 && from+n+TEN<=x.length && winner.hit-n/RATE>=4 && winner.hit-n/RATE<=6);
+    if(shifts.length){
+      const delta=shifts[0];
+      winner.start=(from+delta)/RATE;
+      winner.hit=+(winner.hit-delta/RATE).toFixed(3);
+    }
+  }
+  winner.beat_offset_s=+(winner.hit-Math.round(winner.hit/period)*period).toFixed(3);
   return winner;
 }
 function run(look,file,out) {
-  Match.validate(look);
+  if(!look||typeof look!=="object"||Array.isArray(look))throw Error("需要观察记录。");
+  Match.validateMusic(look);
   if(fs.existsSync(out))throw Error("输出目录已存在，请换一个新目录。");
   if(!fs.statSync(file).isFile())throw Error("需要本地音频文件。");
   const bytes=decode(file,["-t",String(MAX_SECONDS+1),"-ac","1","-ar","16000","-f","f32le"],(MAX_SECONDS+2)*RATE*4);
@@ -93,8 +108,9 @@ function run(look,file,out) {
   wav.writeUInt32LE(16,16);wav.writeUInt16LE(1,20);wav.writeUInt16LE(2,22);
   wav.writeUInt32LE(rate,24);wav.writeUInt32LE(4*rate,28);wav.writeUInt16LE(4,32);
   wav.writeUInt16LE(16,34);wav.write("data",36);wav.writeUInt32LE(wav.length-44,40);audio.copy(wav,44);
+  const motion=job.plan.mode==="cement"?"motion.draft.txt":"motion.txt";
   fs.mkdirSync(out,{recursive:false});
-  for(const [name,content] of Object.entries({"music.wav":wav,"still.txt":job.still,"motion.txt":job.video,
+  for(const [name,content] of Object.entries({"music.wav":wav,"still.txt":job.still,[motion]:job.video,
       "plan.json":JSON.stringify(job.plan,null,2)}))
     fs.writeFileSync(path.join(out,name),content,{flag:"wx"});
   return job.plan;
@@ -102,11 +118,15 @@ function run(look,file,out) {
 module.exports={run,analyse,candidates};
 if(require.main===module){
   try{
-    if(process.argv.length!==5)throw Error("用法  node scripts/auto-director.js look.json BGM.mp3 新目录");
-    const [look,file,out]=process.argv.slice(2);
-    const p=run(JSON.parse(fs.readFileSync(look,"utf8").replace(/^\uFEFF/,"")),file,out);
+    if(![5,6].includes(process.argv.length))throw Error("用法  node scripts/auto-director.js look.json BGM.mp3 新目录 [台账.jsonl]");
+    const [look,file,out,series]=process.argv.slice(2);
+    const input=JSON.parse(fs.readFileSync(look,"utf8").replace(/^\uFEFF/,""));
+    if(series)input.history=require("./series.js").readHistory(series);
+    const p=run(input,file,out);
     console.log(p.id,p.name,p.alternatives[0].reason);
     console.log(p.source,"·",p.bpm,"BPM · 原曲起点",p.offset_s,"s · 片内主拍",p.hit,"s · 原曲主拍",p.source_hit_s,"s");
-    console.log("已生成定妆指令、舞蹈指令、节拍单和原曲片段。图像和视频待 Muse 渲染并检查。");
+    if(p.record)console.log(p.record.wardrobe_id||"自选服装",p.record.wall_id,p.record.camera,p.record.hook_id);
+    for(const note of p.flags||[]) console.warn(note);
+    console.log(p.mode==="cement"?"请先按 still.txt 制作定妆图 F，再用 preflight.py --job 复核坐标并输出 motion.txt。":"已生成经典模式任务。");
   }catch(e){console.error(e.message);process.exitCode=1;}
 }

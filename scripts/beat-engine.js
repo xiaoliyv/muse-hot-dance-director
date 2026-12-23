@@ -17,8 +17,11 @@ const Beat = (() => {
     const at = i => round(hit + p*i);
     const n = dance.counts ? 2 : Math.round(1 / p);
     const last = Math.min(Math.round((9.2-hit)/p), Math.floor((9.50-hit)/p+1e-8));
+    // The final pose is a 0.8 s constraint. Only the preceding change follows the grid.
+    const freeze = loop ? at(last) : 9.2;
+    const settle = Math.round((n+(freeze-hit)/p)/2);
     const cuts = [0,at(Math.round((-hit/p-n)/2)),at(-n),round(hit),at(n),
-                  at(Math.round((n+last)/2)),at(last),10];
+                  at(settle),freeze,10];
     const moves = [...dance.moves, loop
       ? "放松收势，沿最短路径回到参考图的手位、脚位与视线，让下一轮第一拍能自然接上。"
       : "保持刚才的姿势和视线至末帧，定格收尾。"];

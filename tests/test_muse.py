@@ -13,6 +13,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 import build_muse
 import extract_frames
 import finish_clip
+import preflight
 
 JS = shutil.which("node")
 AUDIO = JS and shutil.which("ffmpeg")
@@ -55,7 +56,9 @@ class MuseTests(unittest.TestCase):
                 self.assertEqual(plan["offset_s"],0)
                 with wave.open(str(out/"music.wav"),"rb") as w:
                     self.assertEqual((w.getnchannels(),w.getframerate(),w.getnframes()),(2,48000,480000))
-                self.assertIn("唯一视频首帧",(out/"motion.txt").read_text(encoding="utf-8"))
+                self.assertFalse((out/"motion.txt").exists())
+                self.assertIn("唯一视频首帧",(out/"motion.draft.txt").read_text(encoding="utf-8"))
+                self.assertEqual(plan["segments"][-1]["start"],9.2)
             self.assertEqual(len(ids),3)
 
     @unittest.skipUnless(AUDIO, "需要 Node.js 与 FFmpeg")
@@ -84,7 +87,19 @@ class MuseTests(unittest.TestCase):
             out=Path(tmp)/"ready"
             self.assertEqual(task(120,job).returncode,0)
             movie=ROOT/"examples/demo-grey-cap-street.mp4"
+            with self.assertRaisesRegex(ValueError,"预检"):
+                finish_clip.finish(movie,job,out)
+            rules=json.loads(build_muse.read("config/director.json"))["framing"]
+            preflight.apply_to_job(job,preflight.check(28,90,rules))
+            self.assertTrue((job/"motion.txt").read_text(encoding="utf-8").startswith("【构图预检通过】"))
             report=finish_clip.finish(movie,job,out)
+            self.assertEqual(report["audio"]["status"],"pass")
+            self.assertLessEqual(report["audio"]["true_peak_dbtp"],-1)
+            self.assertLessEqual(abs(report["audio"]["lufs"]+14),1)
+            self.assertIn("LUFS",(out/"review/index.html").read_text(encoding="utf-8"))
+            self.assertEqual(report["audio"]["fade_out_s"],.3)
+            preflight.apply_to_job(job,preflight.check(28,82,rules))
+            self.assertFalse((job/"motion.txt").exists())
             self.assertTrue((out/"dance.mp4").is_file())
             self.assertTrue((out/"review/index.html").is_file())
             self.assertEqual(report["video"]["frame_count"],240)

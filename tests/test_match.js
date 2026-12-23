@@ -19,7 +19,12 @@ for(const k of Object.keys(scope)){
   assert(job.still.includes("B 只提供指定服装"));
   assert(job.video.includes("定妆图 F 作为唯一视频首帧")&&!job.video.includes("A 的"));
   assert(!job.video.includes("B 的")&&!job.video.includes("参考图就是"));
-  for(const field of ["identity","scene","garment"]){
+  assert(!job.still.includes(coat.scene) && !job.video.includes(coat.scene));
+  assert(job.still.includes("水泥墙") && job.video.includes("水泥墙"));
+  assert.equal(job.video.split(job.plan.anchors).length-1,7);
+  const old=makeJob({...coat,scope:k,mode:"classic"},m);
+  assert(old.still.includes(coat.scene)&&old.video.includes(coat.scene));
+  for(const field of ["identity","garment"]){
     assert(job.still.includes(coat[field])&&job.video.includes(coat[field]));
   }
   assert(job.plan.accents.every(a=>job.video.includes(a.at.toFixed(3))));
@@ -51,7 +56,7 @@ for(let mask=0;mask<2**limits.length;mask++){
 }
 for(const id of w.upper){
   const dance=d[id-1];
-  const job=makeJob({...coat,limits:["半身"],recent:d.filter(row=>row!==dance).map(row=>row.id)},m);
+  const job=makeJob({...coat,mode:"classic",limits:["半身"],recent:d.filter(row=>row!==dance).map(row=>row.id)},m);
   assert.equal(job.plan.id,dance.id);
   assert(!/[脚膝腰胯腿]/.test(job.plan.segments.map(s=>s.cue).join("")),dance.id);
 }
@@ -70,3 +75,47 @@ const manual=analyse(x,{start_s:13.125,bpm:125,hit:4.848});
 assert.equal(manual.start,13.125);
 assert.equal(manual.hit,4.848);
 console.log("OK · 58 dances, 512 restriction combinations, scope, separation, upper-body, tempo and offset.");
+
+// An automatic trim can move to the next beat, a manual trim must not move.
+const shifted=new Float32Array(16*16000);
+for(let t=.173;t<15.9;t+=.5)for(let i=0;i<1024;i++)
+  shifted[Math.round(t*16000)+i]=Math.sin(.06*i)*Math.exp(-i/185);
+const aligned=analyse(shifted,{});
+assert(Math.abs(aligned.beat_offset_s)<.002);
+assert(Math.abs((aligned.start-.173)*2-Math.round((aligned.start-.173)*2))<.04);
+const pinned=analyse(shifted,{start_s:0});
+assert.equal(pinned.start,0);
+assert(Math.abs(pinned.beat_offset_s)>.15);
+assert(makeJob(coat,pinned).plan.flags.length);
+const library=require("../config/look.library.example.json");
+const matrix=require("../config/matching.json");
+const rows=require("../config/wardrobe-library.json").items;
+const walls=require("../config/cement-walls.json").walls;
+for(const row of matrix.matrix) {
+  const request={...library,genre:row.bgm};
+  const first=makeJob(request,m).plan.record;
+  const again=makeJob({...request,history:[{...first,status:"draft"}]},m).plan.record;
+  assert.deepEqual(first,again);
+  const next=makeJob({...request,history:[first]},m).plan.record;
+  assert(row.wardrobe.includes(rows.find(w=>w.id===first.wardrobe_id).category));
+  for(const k of ["wardrobe_id","wall_id","hook_id","ending","dance_id"])assert.notEqual(first[k],next[k],row.bgm+" "+k);
+}
+for (const w of rows) {
+  const selection=makeJob({wardrobe_id:w.id},m);
+  assert.equal(selection.plan.record.wardrobe_id,w.id);
+  assert.equal(selection.plan.record.wall_id,w.wall_id);
+  assert.equal(selection.plan.outfit_file,w.file);
+  assert(selection.still.includes(w.name));
+  assert.equal(w.cement_wall,w.wall_id+" "+walls.find(v=>v.id===w.wall_id).name);
+}
+for(const bpm of [80,96,110,120,128,144,160]) for(const hit of [4,5,6]){
+  const j=makeJob(library,{...m,bpm,hit});
+  assert.equal(j.plan.opening.length,4);
+  assert(j.plan.opening[3].hold && j.plan.opening[3].at<2);
+  assert(j.plan.segments.every(s=>s.end>s.start));
+  assert.equal(j.plan.segments[6].start,9.2);
+  assert.equal(j.plan.action_limit,bpm>128?7:8);
+}
+for(const bad of [{genre:"未知"},{wall_id:"W20"},{camera:"CAM-X"},{wardrobe_id:"WARD-999"},{mode:"other"}])
+  assert.throws(()=>makeJob({...library,...bad},m));
+console.log("OK · 199 outfits, all 5 styles, approved history, 3+hold, offset correction and fixed source trim.");
