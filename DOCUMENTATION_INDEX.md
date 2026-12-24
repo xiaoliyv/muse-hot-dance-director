@@ -71,7 +71,7 @@
   - BPM 自适应规则
   - 避雷提醒
 
-- **[config/wardrobe-library.json](config/wardrobe-library.json)** - 服装库（v3.1.0，212 套）
+- **[config/wardrobe-library.json](config/wardrobe-library.json)** - 服装库（v3.1.0，207 套）
   - 199 套经典服装
   - 8 套女团擦边专用服装（WARD-200~207）
 
@@ -227,7 +227,7 @@
 
 ### 更新统计
 - **版本号**：2.8.6 → 3.1.0
-- **服装总数**：199 套 → 212 套
+- **服装总数**：199 套 → 207 套
 - **舞蹈总数**：58 套 → 66 套
 - **配置文件**：8 个全部升级
 

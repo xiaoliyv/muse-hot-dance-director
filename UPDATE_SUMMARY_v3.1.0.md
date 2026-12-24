@@ -36,7 +36,7 @@
 | 项目 | 更新前 | 更新后 | 变化 |
 |---|---|---|---|
 | **版本号** | 2.8.6 | 3.1.0 | ⬆️ 重大升级 |
-| **服装总数** | 199 套 | 212 套 | ➕ 8 套专用服装 |
+| **服装总数** | 199 套 | 207 套 | ➕ 8 套专用服装 |
 | **舞蹈总数** | 58 套 | 66 套 | ➕ 8 套专用舞蹈 |
 | **配置文件** | 8 个 | 8 个 | 🔄 全部升级到 3.1.0 |
 | **代码文件** | direction.js | direction.js | 🔄 添加女团擦边模式 |
@@ -118,7 +118,7 @@
 ### 配置文件
 - `config/matching.json` - 配套规则配置
 - `config/choreography.json` - 编舞规则配置
-- `config/wardrobe-library.json` - 服装库（212 套）
+- `config/wardrobe-library.json` - 服装库（207 套）
 - `config/camera.json` - 运镜配置
 - `config/director.json` - 导演配置
 - `config/audio.json` - 音频配置

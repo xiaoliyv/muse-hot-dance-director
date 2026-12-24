@@ -1,5 +1,5 @@
 {
-  "version": "3.3.0",
+  "version": "3.5.0",
   "rule": "优先从本服装库选择衣服并搭配BGM;用户指定优先,其次库内未用且匹配BGM/季节,库内轮换用完或用户要求新款才自创",
   "character": "assets/character-reference.png 人物锁死,只取服装不取模特脸发型背景",
   "count": 212,
