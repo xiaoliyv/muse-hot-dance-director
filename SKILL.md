@@ -4,11 +4,11 @@ description: 根据人物图、服装图或服装库和音乐编排 10 秒竖屏
 license: MIT
 ---
 
-# Muse 热舞短片导演 · v3.5.0
+# Muse 热舞短片导演 · v3.6.0
 
 只收到安装包时，简述当前能做的步骤并等候素材。用户明确要求的单次调整只用于当前任务。旧版手动编舞台保留经典模式，默认自动流程遵循本页。
 
-完整项目及运行包内，默认人物 A 为 `assets/character-reference.png`。指定新人物时优先使用新图并更新全部身份锚点。未指定服装 B 时优先从 `config/wardrobe-library.json` 的 207 套中选取。正式音乐库为空，等待实际音乐文件，不能将三首练习伴奏当作用户的曲目。单图任务可沿用已确认的穿搭。
+完整项目及运行包内，默认人物 A 为 `assets/character-reference.png`。指定新人物时优先使用新图并更新全部身份锚点。未指定服装 B 时优先从 `config/wardrobe-library.json` 的 54 套中选取，服装文件位于 `/Users/jinlisage/Desktop/wardrobe/`。正式音乐库为空，等待实际音乐文件，不能将三首练习伴奏当作用户的曲目。单图任务可沿用已确认的穿搭。
 
 ## 制作流程
 
